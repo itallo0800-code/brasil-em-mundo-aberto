@@ -1,6 +1,6 @@
 # Roteiro — EP01 Rio de Janeiro
 
-> **Status:** RASCUNHO para aprovação (roteiro técnico v1). A narrativa foi aprovada na decisão D12 (2026-11-30), mas o episódio continua em `rascunho`: briefing e roteiro ainda não têm aprovação registrada. Proposta narrativa de origem: `rascunhos/02_conceito_narrativo_v2.md`.
+> **Status:** aprovado por Jasiele Ferreira em 2026-11-30 (roteiro técnico v1). Narrativa aprovada na decisão D12. Proposta narrativa de origem: `rascunhos/02_conceito_narrativo_v2.md`.
 
 ## Ficha
 - Episódio: EP01

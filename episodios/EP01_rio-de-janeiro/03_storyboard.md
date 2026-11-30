@@ -1,6 +1,6 @@
 # Storyboard — EP01 Rio de Janeiro
 
-> **Status:** RASCUNHO para aprovação (storyboard textual v1). Base: `02_roteiro.md` v1. O episódio continua em `rascunho`. As fichas `cenas/CENA_nnn.json` só são criadas depois da aprovação do storyboard (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
+> **Status:** aprovado por Jasiele Ferreira em 2026-11-30 (storyboard textual v1). Base: `02_roteiro.md` v1. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
 
 ## Ficha
 - Episódio: EP01

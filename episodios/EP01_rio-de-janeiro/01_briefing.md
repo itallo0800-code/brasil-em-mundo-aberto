@@ -7,7 +7,7 @@
 - Responsável pela pesquisa: Claude Code (Skill `briefing-regional` + subagente `pesquisador-regional`), para aprovação de Jasiele Ferreira
 - Data: 2026-11-30
 - Versões usadas: identidade visual v0.1, bíblia cinematográfica v0.1
-- Status deste documento: **aguardando aprovação** (o episódio continua em `rascunho` até o OK)
+- Status deste documento: **aprovado** por Jasiele Ferreira em 2026-11-30. Correções pendentes para a v2 (rocha do Pão de Açúcar, Av. Niemeyer, acidentes de voo livre, obras de autor): pendência T10 do storyboard.
 
 > **Como ler este briefing.** Fatos têm o número da fonte entre colchetes, por exemplo [F3], e a lista completa está em **Fontes**. Escolhas de luz, composição e roteiro são decisões criativas do estúdio, não fatos. O que não foi possível verificar está marcado como **a confirmar** e não deve ir para a tela como afirmação.
 
