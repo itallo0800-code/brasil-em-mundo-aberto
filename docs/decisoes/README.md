@@ -11,8 +11,8 @@ Cada decisão aprovada vira um arquivo `Dnn_titulo.md` com data, contexto, opç�
 | D5 | 27 episódios, começando pelo Rio de Janeiro | aprovada | 2026-11-30 |
 | D6 | Elenco a partir dos 3 personagens do painel | aprovada | 2026-11-30 |
 | D7 | Começar com adaptadores manual e genérico | aprovada | 2026-11-30 |
-| D8 | Versão do DaVinci Resolve (gratuita ou Studio) | **pendente** | — |
-| D9 | Fontes tipográficas finais | **pendente** | — |
-| D10 | Nomes e fichas finais dos personagens | **pendente** | — |
+| D8 | DaVinci Resolve gratuito | aprovada | 2026-11-30 |
+| D9 | Fontes: Anton, Oswald, Inter, Permanent Marker | aprovada | 2026-11-30 |
+| D10 | Personagens Rafa, Luana e Dudu | aprovada | 2026-11-30 |
 
-Todas as decisões D1 a D7 foram aprovadas por Jasiele Ferreira em 2026-11-30, aceitando as recomendações da proposta de arquitetura da Missão 001.
+Todas as decisões D1 a D10 foram aprovadas por Jasiele Ferreira em 2026-11-30 (D1 a D7 aceitando as recomendações da proposta de arquitetura da Missão 001; D8 a D10 em resposta direta).

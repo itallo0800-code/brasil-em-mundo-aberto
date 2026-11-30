@@ -44,6 +44,8 @@ O Resolve tem uma API de script em Python documentada no próprio programa (menu
 
 No Resolve: importe as mídias (nomeadas `CENA_001.mp4`, `CENA_002.mp4`...) e depois File → Import → Timeline, escolhendo o EDL ou o OTIO.
 
-**Caminho opcional (a confirmar):** um script que cria o projeto e a linha do tempo direto pela API. Pelo que consta na documentação conhecida, rodar scripts **de fora** do Resolve é recurso da versão Studio; a versão gratuita roda scripts pelo console interno. A decisão D8 (qual versão a direção usa) define se este caminho será construído. Confirme no README de scripting da sua instalação antes.
+**Versão usada: DaVinci Resolve gratuito (decisão D8).** Por isso o caminho principal acima é o oficial do estúdio: importar a linha do tempo gerada (EDL ou OTIO). Antes da primeira pós-produção, confirme na sua instalação que File → Import → Timeline aceita os dois formatos.
+
+**Automação por script:** pelo que consta na documentação conhecida, rodar scripts de fora do Resolve é recurso da versão Studio; a versão gratuita roda scripts pelo console interno (Workspace → Console). Por isso o estúdio não traz script externo. Se no futuro for útil um script para rodar pelo console interno, ele será escrito a partir do README de scripting da sua instalação.
 
 A pós-produção está fora da Missão 001.

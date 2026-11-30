@@ -4,13 +4,13 @@
 
 As fichas completas ficam em `biblioteca/personagens/<id>/ficha.json` (validadas por `schemas/personagem.schema.json`). As imagens de referência aprovadas de cada personagem vão para `biblioteca/personagens/<id>/referencias/`.
 
-| Id | Nome provisório | Papel | Essência |
+| Id | Nome | Papel | Essência |
 | --- | --- | --- | --- |
 | `PER_rafa` | Rafa | Piloto e guia | Confiante, conhece atalhos, dirige tudo que tem roda |
 | `PER_luana` | Luana | Exploradora | Curiosa, descobre os lugares escondidos de cada estado |
 | `PER_dudu` | Dudu | Alívio cômico | Esperto, sempre com fome, puxa conversa com todo mundo |
 
-Os nomes, idades e detalhes das fichas são **provisórios** e aguardam aprovação da direção.
+Os nomes Rafa, Luana e Dudu foram aprovados na decisão D10 (2026-11-30). Mudanças na aparência ou no figurino base passam por nova aprovação.
 
 ## Regras de consistência
 

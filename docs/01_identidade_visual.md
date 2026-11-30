@@ -47,14 +47,14 @@ Regra de contraste: texto sempre com contraste mínimo de 4,5:1 sobre o fundo. A
 
 Somente fontes gratuitas com licença que permite uso comercial (ex.: SIL Open Font License, Google Fonts).
 
-| Papel | Característica | Sugestão a confirmar |
+| Papel | Fonte | Licença |
 | --- | --- | --- |
-| Título | Sem serifa condensada, pesada, itálica opcional | Anton, Bebas Neue ou Oswald Bold |
-| Rótulo de região ("RIO DE JANEIRO") | Sem serifa condensada em caixa alta | Oswald SemiBold |
-| Legenda e narração na tela | Sem serifa legível | Inter ou Montserrat |
-| Assinatura manuscrita | Pincel/marcador | Permanent Marker |
+| Título | Anton | SIL Open Font License (Google Fonts) |
+| Rótulo de região ("RIO DE JANEIRO") | Oswald SemiBold | SIL Open Font License (Google Fonts) |
+| Legenda e narração na tela | Inter | SIL Open Font License (Google Fonts) |
+| Assinatura manuscrita | Permanent Marker | Apache 2.0 (Google Fonts) |
 
-A escolha final das fontes é uma decisão pendente (ver `docs/decisoes/`). Não imitar o logotipo ou a tipografia de nenhuma franquia de jogo.
+Fontes aprovadas na decisão D9 (2026-11-30). Alternativas reservas, só com nova aprovação: Bebas Neue (título) e Montserrat (legenda). Não imitar o logotipo ou a tipografia de nenhuma franquia de jogo.
 
 ## 4. Tratamento de imagem
 
