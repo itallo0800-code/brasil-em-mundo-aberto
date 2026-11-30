@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Inter, Arial, sans-serif" font-size="14">
+  <title>VEI_conversivel_coral — esquema de proporções (não é arte final)</title>
+  <rect width="900" height="520" fill="#FAF7F2"/>
+  <text x="20" y="30" font-size="18" font-weight="bold" fill="#34363A">Coral — esquema de proporções (vista lateral e vista de cima)</text>
+  <text x="20" y="52" fill="#34363A">Desenho de linhas do estúdio para conferir proporções. Medidas aproximadas e fictícias.</text>
+  <!-- Vista lateral: cunha suave, frente à esquerda -->
+  <line x1="60" y1="270" x2="840" y2="270" stroke="#999" stroke-dasharray="4 4"/>
+  <polygon points="90,250 110,205 400,195 455,192 790,175 810,178 815,250" fill="#DA4B35" stroke="#34363A" stroke-width="2"/>
+  <polygon points="400,195 470,150 500,150 455,192" fill="#CFE0E6" fill-opacity="0.6" stroke="#34363A" stroke-width="3"/>
+  <rect x="120" y="236" width="660" height="8" fill="#34363A"/>
+  <line x1="92" y1="215" x2="140" y2="213" stroke="#FFF4D6" stroke-width="4"/>
+  <line x1="790" y1="185" x2="812" y2="184" stroke="#8B1E1E" stroke-width="4"/>
+  <rect x="520" y="168" width="40" height="24" fill="#EFE3CC" stroke="#34363A"/>
+  <rect x="640" y="164" width="34" height="20" fill="#EFE3CC" stroke="#34363A"/>
+  <circle cx="215" cy="250" r="34" fill="#34363A"/><circle cx="215" cy="250" r="20" fill="#C9C9C9"/>
+  <circle cx="705" cy="250" r="34" fill="#34363A"/><circle cx="705" cy="250" r="20" fill="#C9C9C9"/>
+  <line x1="90" y1="300" x2="815" y2="300" stroke="#34363A"/><text x="400" y="320" fill="#34363A">comprimento ≈ 4,1 m</text>
+  <line x1="215" y1="285" x2="705" y2="285" stroke="#34363A" stroke-dasharray="2 3"/><text x="400" y="280" fill="#34363A">entre-eixos ≈ 2,5 m</text>
+  <line x1="850" y1="150" x2="850" y2="284" stroke="#34363A"/><text x="760" y="140" fill="#34363A">altura ≈ 1,25 m</text>
+  <text x="90" y="110" fill="#34363A">frente lisa, sem grade · faixa fina de faróis</text>
+  <text x="560" y="110" fill="#34363A">linha de cintura única, subindo para trás</text>
+  <text x="60" y="350" fill="#34363A">Sem capota · para-brisa baixo e inclinado · faixa grafite baixa · rodas de disco prata fosco</text>
+  <!-- Vista de cima -->
+  <rect x="250" y="380" width="400" height="110" rx="26" fill="#DA4B35" stroke="#34363A" stroke-width="2"/>
+  <rect x="385" y="398" width="150" height="74" rx="8" fill="#EFE3CC" stroke="#34363A"/>
+  <line x1="460" y1="398" x2="460" y2="472" stroke="#34363A"/>
+  <line x1="385" y1="435" x2="535" y2="435" stroke="#34363A"/>
+  <text x="670" y="430" fill="#34363A">vista de cima: bancos creme</text>
+  <text x="670" y="448" fill="#34363A">no terço central (2 + 2)</text>
+  <text x="140" y="440" fill="#34363A">frente</text>
+</svg>
