@@ -1,7 +1,7 @@
 # D14 — Vozes do elenco (EP01 em diante)
 
 - **Data:** 2026-11-30
-- **Status:** escolhida por Jasiele Ferreira, **com pendência de origem e licença**
+- **Status:** escolhida por Jasiele Ferreira, **origem informada; uso comercial provável, com ressalvas (ver pendências)**
 - **Contexto:** testes com vozes abertas (Piper e Kokoro, ver `episodios/EP01_rio-de-janeiro/rascunhos/testes_voz/fontes.md`). Depois de ouvir, Jasiele enviou as próprias amostras e pediu: "utilize essas vozes aqui".
 
 ## Decisão
@@ -17,6 +17,11 @@ As vozes abertas dos testes ficam como reserva.
 
 ## Pendências antes de gerar ou publicar
 
-1. **Origem e licença:** segundo Jasiele (2026-11-30), os áudios vieram de um app feito no Lovable (construtor de apps com IA, lovable.dev). O Lovable não gera voz sozinho: o app chama um motor de voz de terceiros. Os termos do Lovable dão ao cliente a posse do que é gerado, "sujeito a direitos de terceiros nos modelos" (https://lovable.dev/product-terms). Falta confirmar **qual motor de voz** o app usa (por exemplo ElevenLabs, OpenAI ou Google), qual voz e qual plano, e se esse plano permite uso comercial em vídeos monetizados. Sem isso, as vozes valem só para avaliação.
+1. **Origem e licença (atualizado 2026-11-30):** segundo Jasiele, as quatro vozes cariocas e a toma 2 do Rafa foram geradas no gerador de fala do Lovable com **Google Gemini TTS** (vozes prontas do Google, sem clonagem). Ela também usou OpenAI gpt-4o-mini-tts (voz onyx) numa narração e Google Lyria numa trilha, fora do fluxo do estúdio.
+   - **Lovable:** é o cliente das APIs. Pelos termos de produto, o que for gerado é do cliente, "sujeito a direitos de terceiros nos modelos" (https://lovable.dev/product-terms).
+   - **Gemini TTS:** o Google não reivindica a posse do conteúdo gerado e pode gerar algo parecido para outras pessoas. O usuário responde pelo uso (Gemini API Additional Terms, https://ai.google.dev/gemini-api/terms). Não há proibição de uso comercial nesses termos. **Risco:** os modelos de TTS do Gemini costumam sair como "preview", e alguns termos de produtos preview do Google vetam uso comercial ou em produção. Confirmar a versão do modelo usado no Lovable.
+   - **OpenAI TTS (narração):** a saída pertence ao cliente, mas os termos exigem **avisar claramente que a voz é gerada por IA** (https://openai.com/policies/service-terms/).
+   - **Google Lyria (trilha):** toda faixa leva marca d'água SynthID. O uso comercial ainda não está claro nas fontes públicas, e algumas variantes estão em preview. A bíblia v0.2 pede trilha instrumental original; tratar a Lyria como pendente.
+   - **Recomendação:** marcar os vídeos como "contém vozes geradas por IA" na descrição e no rótulo de conteúdo sintético das plataformas, e guardar o nome do modelo e a data de cada geração. Até a confirmação acima, as vozes valem para produção interna e avaliação.
 2. **Marca:** a amostra do ambulante cita "biscoito Globo". Nas falas finais, a marca sai (aprovado por Jasiele em 2026-11-30); usar "biscoito de polvilho".
 3. Revisar com `revisor-conformidade` quando a origem for confirmada.
