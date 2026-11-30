@@ -4,18 +4,73 @@
   "estado": "Rio de Janeiro",
   "regiao": "Sudeste",
   "titulo_provisorio": "Rio de Janeiro em Mundo Aberto",
-  "status": "rascunho",
+  "status": "storyboard_aprovado",
   "duracao_alvo_s": 75,
   "versao_identidade_visual": "0.1",
-  "versao_biblia_cinematografica": "0.1",
-  "personagens": [],
-  "aprovacoes": [],
+  "versao_biblia_cinematografica": "0.2",
+  "personagens": [
+    "PER_rafa",
+    "PER_luana",
+    "PER_dudu"
+  ],
+  "aprovacoes": [
+    {
+      "etapa": "briefing_aprovado",
+      "aprovado_por": "Jasiele Ferreira",
+      "data": "2026-11-30"
+    },
+    {
+      "etapa": "roteiro_aprovado",
+      "aprovado_por": "Jasiele Ferreira",
+      "data": "2026-11-30"
+    },
+    {
+      "etapa": "storyboard_aprovado",
+      "aprovado_por": "Jasiele Ferreira",
+      "data": "2026-11-30"
+    }
+  ],
   "criado_em": "2026-11-30",
   "historico": [
     {
       "data": "2026-11-30",
       "evento": "episódio criado",
       "status": "rascunho"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "briefing regional entregue para aprovação",
+      "status": "rascunho"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "conceito narrativo v2 entregue como rascunho (rascunhos/02_conceito_narrativo_v2.md)",
+      "status": "rascunho"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "proposta narrativa aprovada com direcionamentos (decisão D12); roteiro técnico v1 e storyboard textual v1 entregues como rascunho",
+      "status": "rascunho"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "avançou para briefing_aprovado",
+      "status": "briefing_aprovado"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "avançou para roteiro_aprovado",
+      "status": "roteiro_aprovado"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "avançou para storyboard_aprovado",
+      "status": "storyboard_aprovado"
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "bíblia cinematográfica v0.2 (D13) e ficha do carro v2 aprovadas por Jasiele Ferreira; episódio passa a registrar bíblia 0.2",
+      "status": "storyboard_aprovado"
     }
   ]
 }
