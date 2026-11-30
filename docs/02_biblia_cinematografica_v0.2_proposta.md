@@ -1,6 +1,6 @@
-# Bíblia cinematográfica — v0.2 (PROPOSTA)
+# Bíblia cinematográfica — v0.2 (PROPOSTA, APROVADA em 2026-11-30)
 
-> **Status:** proposta para revisão da direção (decisão D13). **Não está em vigor.** A versão vigente continua sendo `docs/02_biblia_cinematografica.md` (v0.1), que não foi alterada.
+> **Status:** aprovada por Jasiele Ferreira em 2026-11-30. O texto em vigor, sem as marcas, está em `docs/02_biblia_cinematografica.md`. Este arquivo fica como registro das mudanças. (Texto original desta linha: proposta para revisão da direção, decisão D13.) A versão vigente continua sendo `docs/02_biblia_cinematografica.md` (v0.1), que não foi alterada.
 >
 > **Se aprovada:** a v0.1 é copiada para `docs/_arquivo/02_biblia_cinematografica_v0.1.md`, este texto passa a ser o `docs/02_biblia_cinematografica.md` (v0.2) e os episódios novos registram `versao_biblia_cinematografica: "0.2"`. O EP01 é atualizado para v0.2, porque já foi planejado com estas regras.
 >

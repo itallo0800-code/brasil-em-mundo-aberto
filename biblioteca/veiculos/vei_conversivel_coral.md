@@ -1,6 +1,6 @@
 # VEI_conversivel_coral — carro do Rafa
 
-- **Status:** proposta (desenho aprovado em conceito na decisão D12; descrição fixa aguardando aprovação)
+- **Status:** substituída pela v2 aprovada em 2026-11-30 (`vei_conversivel_coral_v2.md`). Use a descrição fixa da v2.
 - **Usado em:** EP01 Rio de Janeiro (cenas 03, 05, 06, 07, 15, 16, 19, 20) e episódios futuros com o Rafa ao volante.
 
 ## Desenho original (português)

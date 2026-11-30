@@ -1,6 +1,6 @@
-# VEI_conversivel_coral — ficha técnica completa (v2, PROPOSTA)
+# VEI_conversivel_coral — ficha técnica completa (v2, APROVADA)
 
-- **Status:** proposta para revisão. Conceito aprovado na decisão D12 (carro fictício coral, desenho original, sem logotipos ou semelhança com modelos comerciais). A ficha completa aguarda aprovação definitiva.
+- **Status:** aprovada por Jasiele Ferreira em 2026-11-30 (conceito na decisão D12, ficha completa nesta data).
 - **Substitui:** `vei_conversivel_coral.md` (v1, resumo), que fica guardada como histórico.
 - **Usado em:** EP01 Rio de Janeiro (cenas 003, 005, 006, 007, 015, 016, 019, 020) e episódios futuros em que o Rafa dirige.
 - **Esquema de proporções:** `vei_conversivel_coral_esquema.svg` (desenho de linhas feito pelo estúdio, sem gerador; serve para conferir proporções, não é arte final).
@@ -129,4 +129,4 @@ As imagens aprovadas ficam em `biblioteca/veiculos/vei_conversivel_coral/referen
 
 ## 11. Histórico
 - v1 (2026-11-30): resumo inicial com descrição fixa e negativo.
-- v2 (2026-11-30): ficha completa com proporções, vistas, materiais, checklist de originalidade, continuidade por cena, prompts completo e curto, e esquema de proporções. Revisão de conformidade: negativos retirados do prompt positivo e risco de silhueta anos 70/80 incluído.
+- v2 (2026-11-30, aprovada no mesmo dia): ficha completa com proporções, vistas, materiais, checklist de originalidade, continuidade por cena, prompts completo e curto, e esquema de proporções. Revisão de conformidade: negativos retirados do prompt positivo e risco de silhueta anos 70/80 incluído.

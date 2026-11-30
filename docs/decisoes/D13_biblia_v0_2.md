@@ -1,7 +1,7 @@
 # D13 — Proposta de bíblia cinematográfica v0.2
 
 - **Data:** 2026-11-30
-- **Status:** proposta (aguardando aprovação de Jasiele Ferreira)
+- **Status:** aprovada por Jasiele Ferreira em 2026-11-30 (inclui o texto de D11, o adendo M11 e o sotaque das vozes)
 - **Versão vigente:** `docs/02_biblia_cinematografica.md` v0.1 — **não foi alterada**.
 - **Se aprovada:** a v0.1 é copiada para `docs/_arquivo/02_biblia_cinematografica_v0.1.md`, o arquivo principal passa a v0.2 com as mudanças abaixo, e os episódios novos registram `versao_biblia_cinematografica: "0.2"`.
 
