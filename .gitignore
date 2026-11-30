@@ -1,0 +1,25 @@
+# Credenciais: nunca versionar
+.env
+.env.*
+!.env.example
+
+# Midia pesada (fica no computador ou num drive)
+episodios/*/geracoes/*
+episodios/*/pos/*
+!episodios/*/geracoes/.gitkeep
+!episodios/*/pos/.gitkeep
+*.mp4
+*.mov
+*.wav
+*.drp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Sistema
+.DS_Store
+Thumbs.db

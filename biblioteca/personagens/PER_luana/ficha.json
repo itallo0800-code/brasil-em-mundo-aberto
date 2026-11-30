@@ -1,0 +1,32 @@
+{
+  "id": "PER_luana",
+  "nome": "Luana",
+  "status": "provisorio",
+  "papel": "Exploradora",
+  "idade_aparente": "cerca de 27 anos",
+  "personalidade": [
+    "curiosa",
+    "corajosa",
+    "descobre lugares escondidos"
+  ],
+  "aparencia": {
+    "pele": "morena clara",
+    "cabelo": "castanho escuro, longo e ondulado",
+    "rosto": "sorriso largo",
+    "corpo": "esportivo"
+  },
+  "figurino_base": [
+    "camiseta verde-mata",
+    "jaqueta corta-vento amarela amarrada na cintura",
+    "short jeans",
+    "tênis branco sem marca",
+    "óculos escuros redondos"
+  ],
+  "descricao_fixa_prompt": "a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses",
+  "imagens_referencia": [],
+  "restricoes": [
+    "Não se parece com nenhuma pessoa real",
+    "Sem marcas visíveis na roupa",
+    "Sem armas, sem sexualização"
+  ]
+}

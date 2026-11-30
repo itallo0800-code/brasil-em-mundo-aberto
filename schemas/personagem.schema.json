@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "personagem.schema.json",
+  "title": "Personagem recorrente",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "nome",
+    "status",
+    "papel",
+    "personalidade",
+    "aparencia",
+    "figurino_base",
+    "descricao_fixa_prompt",
+    "restricoes"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PER_[a-z0-9_]+$"
+    },
+    "nome": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "provisorio",
+        "aprovado"
+      ]
+    },
+    "papel": {
+      "type": "string"
+    },
+    "idade_aparente": {
+      "type": "string"
+    },
+    "personalidade": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "aparencia": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "figurino_base": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "descricao_fixa_prompt": {
+      "type": "string",
+      "minLength": 20
+    },
+    "imagens_referencia": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3
+    },
+    "restricoes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

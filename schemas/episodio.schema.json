@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episodio.schema.json",
+  "title": "Episódio",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "uf",
+    "estado",
+    "titulo_provisorio",
+    "status",
+    "versao_identidade_visual",
+    "versao_biblia_cinematografica",
+    "personagens",
+    "aprovacoes",
+    "criado_em"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^EP\\d{2}$"
+    },
+    "uf": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "estado": {
+      "type": "string"
+    },
+    "regiao": {
+      "type": "string"
+    },
+    "titulo_provisorio": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "rascunho",
+        "briefing_aprovado",
+        "roteiro_aprovado",
+        "storyboard_aprovado",
+        "fichas_validas",
+        "pronto_para_geracao",
+        "gerado",
+        "pos_producao",
+        "publicado"
+      ]
+    },
+    "duracao_alvo_s": {
+      "type": "number"
+    },
+    "versao_identidade_visual": {
+      "type": "string"
+    },
+    "versao_biblia_cinematografica": {
+      "type": "string"
+    },
+    "personagens": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^PER_[a-z0-9_]+$"
+      }
+    },
+    "aprovacoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "etapa",
+          "aprovado_por",
+          "data"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "etapa": {
+            "type": "string"
+          },
+          "aprovado_por": {
+            "type": "string",
+            "minLength": 1
+          },
+          "data": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "observacao": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "criado_em": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "historico": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

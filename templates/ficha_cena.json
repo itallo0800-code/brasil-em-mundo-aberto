@@ -1,0 +1,39 @@
+{
+  "id": "CENA_001",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "gancho",
+  "duracao_s": 3,
+  "locacao": {
+    "nome": "Nome do lugar",
+    "cidade": "Cidade",
+    "descricao": "Arquitetura e paisagem reconhecíveis que precisam aparecer"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": ""
+  },
+  "camera": {
+    "enquadramento": "plano_aereo",
+    "lente_mm": 16,
+    "movimento": "drone_avanco",
+    "notas": ""
+  },
+  "personagens": [],
+  "acao": "O que acontece na cena, em uma ou duas frases",
+  "texto_na_tela": "",
+  "audio": {
+    "trilha": "",
+    "efeitos": [],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "",
+    "video": "",
+    "negativo": ""
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

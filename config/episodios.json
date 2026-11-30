@@ -1,0 +1,249 @@
+{
+  "versao": "0.1",
+  "observacao": "Ordem aprovada na decisão D5 (2026-11-30): os 7 estados do painel primeiro, depois DF e demais estados. A ordem pode mudar com aprovação.",
+  "episodios": [
+    {
+      "id": "EP01",
+      "uf": "RJ",
+      "estado": "Rio de Janeiro",
+      "regiao": "Sudeste",
+      "pasta": "EP01_rio-de-janeiro",
+      "titulo_provisorio": "Rio de Janeiro em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP02",
+      "uf": "SP",
+      "estado": "São Paulo",
+      "regiao": "Sudeste",
+      "pasta": "EP02_sao-paulo",
+      "titulo_provisorio": "São Paulo em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP03",
+      "uf": "BA",
+      "estado": "Bahia",
+      "regiao": "Nordeste",
+      "pasta": "EP03_bahia",
+      "titulo_provisorio": "Bahia em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP04",
+      "uf": "PE",
+      "estado": "Pernambuco",
+      "regiao": "Nordeste",
+      "pasta": "EP04_pernambuco",
+      "titulo_provisorio": "Pernambuco em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP05",
+      "uf": "AM",
+      "estado": "Amazonas",
+      "regiao": "Norte",
+      "pasta": "EP05_amazonas",
+      "titulo_provisorio": "Amazonas em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP06",
+      "uf": "MG",
+      "estado": "Minas Gerais",
+      "regiao": "Sudeste",
+      "pasta": "EP06_minas-gerais",
+      "titulo_provisorio": "Minas Gerais em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP07",
+      "uf": "CE",
+      "estado": "Ceará",
+      "regiao": "Nordeste",
+      "pasta": "EP07_ceara",
+      "titulo_provisorio": "Ceará em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP08",
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "regiao": "Centro-Oeste",
+      "pasta": "EP08_distrito-federal",
+      "titulo_provisorio": "Distrito Federal em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP09",
+      "uf": "PR",
+      "estado": "Paraná",
+      "regiao": "Sul",
+      "pasta": "EP09_parana",
+      "titulo_provisorio": "Paraná em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP10",
+      "uf": "RS",
+      "estado": "Rio Grande do Sul",
+      "regiao": "Sul",
+      "pasta": "EP10_rio-grande-do-sul",
+      "titulo_provisorio": "Rio Grande do Sul em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP11",
+      "uf": "SC",
+      "estado": "Santa Catarina",
+      "regiao": "Sul",
+      "pasta": "EP11_santa-catarina",
+      "titulo_provisorio": "Santa Catarina em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP12",
+      "uf": "PA",
+      "estado": "Pará",
+      "regiao": "Norte",
+      "pasta": "EP12_para",
+      "titulo_provisorio": "Pará em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP13",
+      "uf": "MA",
+      "estado": "Maranhão",
+      "regiao": "Nordeste",
+      "pasta": "EP13_maranhao",
+      "titulo_provisorio": "Maranhão em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP14",
+      "uf": "GO",
+      "estado": "Goiás",
+      "regiao": "Centro-Oeste",
+      "pasta": "EP14_goias",
+      "titulo_provisorio": "Goiás em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP15",
+      "uf": "ES",
+      "estado": "Espírito Santo",
+      "regiao": "Sudeste",
+      "pasta": "EP15_espirito-santo",
+      "titulo_provisorio": "Espírito Santo em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP16",
+      "uf": "RN",
+      "estado": "Rio Grande do Norte",
+      "regiao": "Nordeste",
+      "pasta": "EP16_rio-grande-do-norte",
+      "titulo_provisorio": "Rio Grande do Norte em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP17",
+      "uf": "PB",
+      "estado": "Paraíba",
+      "regiao": "Nordeste",
+      "pasta": "EP17_paraiba",
+      "titulo_provisorio": "Paraíba em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP18",
+      "uf": "AL",
+      "estado": "Alagoas",
+      "regiao": "Nordeste",
+      "pasta": "EP18_alagoas",
+      "titulo_provisorio": "Alagoas em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP19",
+      "uf": "SE",
+      "estado": "Sergipe",
+      "regiao": "Nordeste",
+      "pasta": "EP19_sergipe",
+      "titulo_provisorio": "Sergipe em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP20",
+      "uf": "PI",
+      "estado": "Piauí",
+      "regiao": "Nordeste",
+      "pasta": "EP20_piaui",
+      "titulo_provisorio": "Piauí em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP21",
+      "uf": "MT",
+      "estado": "Mato Grosso",
+      "regiao": "Centro-Oeste",
+      "pasta": "EP21_mato-grosso",
+      "titulo_provisorio": "Mato Grosso em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP22",
+      "uf": "MS",
+      "estado": "Mato Grosso do Sul",
+      "regiao": "Centro-Oeste",
+      "pasta": "EP22_mato-grosso-do-sul",
+      "titulo_provisorio": "Mato Grosso do Sul em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP23",
+      "uf": "TO",
+      "estado": "Tocantins",
+      "regiao": "Norte",
+      "pasta": "EP23_tocantins",
+      "titulo_provisorio": "Tocantins em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP24",
+      "uf": "RO",
+      "estado": "Rondônia",
+      "regiao": "Norte",
+      "pasta": "EP24_rondonia",
+      "titulo_provisorio": "Rondônia em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP25",
+      "uf": "AC",
+      "estado": "Acre",
+      "regiao": "Norte",
+      "pasta": "EP25_acre",
+      "titulo_provisorio": "Acre em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP26",
+      "uf": "AP",
+      "estado": "Amapá",
+      "regiao": "Norte",
+      "pasta": "EP26_amapa",
+      "titulo_provisorio": "Amapá em Mundo Aberto",
+      "status": "rascunho"
+    },
+    {
+      "id": "EP27",
+      "uf": "RR",
+      "estado": "Roraima",
+      "regiao": "Norte",
+      "pasta": "EP27_roraima",
+      "titulo_provisorio": "Roraima em Mundo Aberto",
+      "status": "rascunho"
+    }
+  ]
+}

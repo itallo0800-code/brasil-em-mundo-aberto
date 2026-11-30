@@ -1,0 +1,31 @@
+{
+  "id": "PER_rafa",
+  "nome": "Rafa",
+  "status": "provisorio",
+  "papel": "Piloto e guia",
+  "idade_aparente": "cerca de 30 anos",
+  "personalidade": [
+    "confiante",
+    "bem-humorado",
+    "conhece todos os atalhos"
+  ],
+  "aparencia": {
+    "pele": "morena",
+    "cabelo": "preto curto, degradê",
+    "rosto": "barba curta bem aparada",
+    "corpo": "atlético"
+  },
+  "figurino_base": [
+    "regata preta lisa",
+    "corrente prateada fina",
+    "óculos escuros de aviador",
+    "bermuda cargo cáqui"
+  ],
+  "descricao_fixa_prompt": "a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts",
+  "imagens_referencia": [],
+  "restricoes": [
+    "Não se parece com nenhuma pessoa real",
+    "Sem marcas visíveis na roupa",
+    "Sem armas, sem sexualização"
+  ]
+}

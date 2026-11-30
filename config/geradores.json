@@ -1,0 +1,21 @@
+{
+  "observacao": "Nenhum adaptador chama servico pago sem pago_autorizado=true E sem estimativa de custo aprovada. Credenciais ficam somente no arquivo .env (fora do Git).",
+  "adaptador_padrao": "manual",
+  "adaptadores": {
+    "manual": {
+      "ativo": true,
+      "pago": false,
+      "pago_autorizado": false,
+      "descricao": "Exporta prompts em texto e JSON para colar em qualquer ferramenta. Custo zero."
+    },
+    "generico": {
+      "ativo": false,
+      "pago": true,
+      "pago_autorizado": false,
+      "descricao": "Esqueleto para uma API oficial ainda nao escolhida (decisao D7). Le a URL e o nome da variavel de credencial do .env.",
+      "variavel_url": "GERADOR_GENERICO_URL",
+      "variavel_credencial": "GERADOR_GENERICO_CHAVE",
+      "documentacao_oficial": null
+    }
+  }
+}

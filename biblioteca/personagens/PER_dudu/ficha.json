@@ -1,0 +1,31 @@
+{
+  "id": "PER_dudu",
+  "nome": "Dudu",
+  "status": "provisorio",
+  "papel": "Alívio cômico",
+  "idade_aparente": "cerca de 25 anos",
+  "personalidade": [
+    "esperto",
+    "sempre com fome",
+    "faz amizade com todo mundo"
+  ],
+  "aparencia": {
+    "pele": "negra",
+    "cabelo": "curto",
+    "rosto": "bigode fino",
+    "corpo": "magro"
+  },
+  "figurino_base": [
+    "boné verde-escuro liso",
+    "camiseta cinza-grafite",
+    "bermuda azul",
+    "chinelo"
+  ],
+  "descricao_fixa_prompt": "a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops",
+  "imagens_referencia": [],
+  "restricoes": [
+    "Não se parece com nenhuma pessoa real",
+    "Sem marcas visíveis na roupa",
+    "Sem armas, sem sexualização"
+  ]
+}

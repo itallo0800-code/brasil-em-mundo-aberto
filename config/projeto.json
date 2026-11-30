@@ -1,0 +1,39 @@
+{
+  "nome": "Brasil em Mundo Aberto",
+  "versao_estrutura": "0.1.0",
+  "idioma": "pt-BR",
+  "formato": {
+    "proporcao": "9:16",
+    "largura_px": 1080,
+    "altura_px": 1920,
+    "fps": 30
+  },
+  "duracao_alvo_s": {
+    "min": 60,
+    "max": 90
+  },
+  "versao_identidade_visual": "0.1",
+  "versao_biblia_cinematografica": "0.1",
+  "episodios_previstos": 27,
+  "estados_do_fluxo": [
+    "rascunho",
+    "briefing_aprovado",
+    "roteiro_aprovado",
+    "storyboard_aprovado",
+    "fichas_validas",
+    "pronto_para_geracao",
+    "gerado",
+    "pos_producao",
+    "publicado"
+  ],
+  "estados_que_exigem_aprovacao": [
+    "briefing_aprovado",
+    "roteiro_aprovado",
+    "storyboard_aprovado",
+    "pronto_para_geracao",
+    "gerado",
+    "publicado"
+  ],
+  "geracao_autorizada": false,
+  "observacao_geracao": "Missão 001 vai até pronto_para_geracao. Mudar para true só com uma missão que autorize gerar imagens/vídeos."
+}

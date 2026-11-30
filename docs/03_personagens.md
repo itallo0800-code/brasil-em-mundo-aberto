@@ -1,0 +1,22 @@
+# Personagens — elenco fixo v0.1
+
+> Decisão D6 (2026-11-30): os três personagens do painel de referência são o ponto de partida, com nomes e fichas fictícias novas. Nenhum deles pode se parecer com uma pessoa real.
+
+As fichas completas ficam em `biblioteca/personagens/<id>/ficha.json` (validadas por `schemas/personagem.schema.json`). As imagens de referência aprovadas de cada personagem vão para `biblioteca/personagens/<id>/referencias/`.
+
+| Id | Nome provisório | Papel | Essência |
+| --- | --- | --- | --- |
+| `PER_rafa` | Rafa | Piloto e guia | Confiante, conhece atalhos, dirige tudo que tem roda |
+| `PER_luana` | Luana | Exploradora | Curiosa, descobre os lugares escondidos de cada estado |
+| `PER_dudu` | Dudu | Alívio cômico | Esperto, sempre com fome, puxa conversa com todo mundo |
+
+Os nomes, idades e detalhes das fichas são **provisórios** e aguardam aprovação da direção.
+
+## Regras de consistência
+
+1. A descrição física da ficha (`descricao_fixa_prompt`) é copiada literalmente em todo prompt em que o personagem aparece.
+2. O figurino base não muda; itens regionais são acrescentados e registrados na ficha de cena.
+3. Cada personagem tem até 3 imagens de referência aprovadas; geradores que aceitam imagem de referência devem recebê-las.
+4. Novos personagens recorrentes entram somente com ficha aprovada.
+5. Figurantes são genéricos e não precisam de ficha.
+6. Nada de sexualização, violência explícita ou armas em destaque.

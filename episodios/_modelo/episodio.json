@@ -1,0 +1,15 @@
+{
+  "id": "{{EP}}",
+  "uf": "{{UF}}",
+  "estado": "{{ESTADO}}",
+  "regiao": "{{REGIAO}}",
+  "titulo_provisorio": "{{TITULO}}",
+  "status": "rascunho",
+  "duracao_alvo_s": 75,
+  "versao_identidade_visual": "{{VERSAO_IDENTIDADE}}",
+  "versao_biblia_cinematografica": "{{VERSAO_BIBLIA}}",
+  "personagens": [],
+  "aprovacoes": [],
+  "criado_em": "{{DATA}}",
+  "historico": []
+}

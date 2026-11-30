@@ -1,0 +1,5 @@
+jsonschema>=4.20,<5
+Pillow>=10
+pytest>=8
+# Opcional, so para a pos-producao (exportar linha do tempo OTIO para o DaVinci):
+# opentimelineio>=0.17

@@ -1,0 +1,100 @@
+{
+  "tolerancia_duracao_s": 5,
+  "proporcao_alvo": 0.5625,
+  "tolerancia_proporcao": 0.01,
+  "extensoes_imagem": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp"
+  ],
+  "termos_proibidos": [
+    "GTA",
+    "Grand Theft Auto",
+    "Rockstar",
+    "Los Santos",
+    "Vice City",
+    "Liberty City",
+    "Ferrari",
+    "Lamborghini",
+    "Porsche",
+    "Volkswagen",
+    "Chevrolet",
+    "Fiat",
+    "Toyota",
+    "Honda",
+    "Yamaha",
+    "Harley-Davidson",
+    "BMW",
+    "Mercedes-Benz",
+    "Audi",
+    "Coca-Cola",
+    "Nike",
+    "Adidas"
+  ],
+  "pastas_ignoradas_na_varredura": [
+    ".git",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "geracoes",
+    "pos",
+    "node_modules",
+    ".pytest_cache"
+  ],
+  "padroes_credencial": [
+    "sk-[A-Za-z0-9_\\-]{20,}",
+    "AKIA[0-9A-Z]{16}",
+    "AIza[0-9A-Za-z_\\-]{35}",
+    "ghp_[A-Za-z0-9]{36}",
+    "xox[baprs]-[A-Za-z0-9\\-]{10,}",
+    "-----BEGIN [A-Z ]*PRIVATE KEY-----",
+    "(?i)(api[_-]?key|secret|senha|password|token)\\s*[:=]\\s*['\"][^'\"\\s]{12,}['\"]"
+  ],
+  "secoes_obrigatorias": {
+    "01_briefing.md": [
+      "Identificação",
+      "Cidades e locações",
+      "Arquitetura",
+      "Paisagem e natureza",
+      "Cultura",
+      "Clima e luz",
+      "Linguagem",
+      "Veículos",
+      "Cuidados",
+      "Fontes"
+    ],
+    "02_roteiro.md": [
+      "Ficha",
+      "Gancho",
+      "Blocos",
+      "Chamada final",
+      "Duração total"
+    ],
+    "03_storyboard.md": [
+      "Ficha",
+      "Cenas"
+    ]
+  },
+  "pastas_varridas_termos": [
+    "episodios",
+    "biblioteca",
+    "templates"
+  ],
+  "arquivos_ignorados_termos": [
+    "biblioteca/moodboard/LEIA-ME.md"
+  ],
+  "extensoes_texto": [
+    ".md",
+    ".json",
+    ".txt",
+    ".py",
+    ".yml",
+    ".yaml",
+    ".toml",
+    ".cfg",
+    ".ini",
+    ".csv",
+    ".edl"
+  ]
+}
