@@ -14,5 +14,6 @@ Cada decisão aprovada vira um arquivo `Dnn_titulo.md` com data, contexto, opç�
 | D8 | DaVinci Resolve gratuito | aprovada | 2026-11-30 |
 | D9 | Fontes: Anton, Oswald, Inter, Permanent Marker | aprovada | 2026-11-30 |
 | D10 | Personagens Rafa, Luana e Dudu | aprovada | 2026-11-30 |
+| D11 | Tempos dos blocos em episódios com menos de 90 s | proposta | 2026-11-30 |
 
 Todas as decisões D1 a D10 foram aprovadas por Jasiele Ferreira em 2026-11-30 (D1 a D7 aceitando as recomendações da proposta de arquitetura da Missão 001; D8 a D10 em resposta direta).
