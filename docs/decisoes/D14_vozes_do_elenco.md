@@ -17,6 +17,6 @@ As vozes abertas dos testes ficam como reserva.
 
 ## Pendências antes de gerar ou publicar
 
-1. **Origem e licença:** os arquivos não informam a ferramenta que os gerou. Confirmar o serviço, o plano usado e se ele permite uso comercial em vídeos monetizados. Sem isso, as vozes valem só para avaliação.
+1. **Origem e licença:** segundo Jasiele (2026-11-30), os áudios vieram de um app feito no Lovable (construtor de apps com IA, lovable.dev). O Lovable não gera voz sozinho: o app chama um motor de voz de terceiros. Os termos do Lovable dão ao cliente a posse do que é gerado, "sujeito a direitos de terceiros nos modelos" (https://lovable.dev/product-terms). Falta confirmar **qual motor de voz** o app usa (por exemplo ElevenLabs, OpenAI ou Google), qual voz e qual plano, e se esse plano permite uso comercial em vídeos monetizados. Sem isso, as vozes valem só para avaliação.
 2. **Marca:** a amostra do ambulante cita "biscoito Globo". Nas falas finais, a marca sai (aprovado por Jasiele em 2026-11-30); usar "biscoito de polvilho".
 3. Revisar com `revisor-conformidade` quando a origem for confirmada.
