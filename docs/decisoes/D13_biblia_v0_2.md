@@ -75,3 +75,9 @@ As decisões D11 e D12 (EP01) e as revisões de conformidade e continuidade cria
 
 ## O que não muda
 Vocabulário oficial de enquadramento, movimento e luz; regras de ritmo (1,5 a 3 s na exploração, até 5 s em revelações); formato 9:16; ordem dos blocos; regras de personagens.
+
+## Adendo (2026-11-30): documento completo para revisão
+- O texto integral proposto da bíblia v0.2 está em `docs/02_biblia_cinematografica_v0.2_proposta.md`, com as mudanças marcadas como [NOVO] e [ALTERADO] e o texto da v0.1 citado ao lado. A v0.1 não foi alterada.
+- **M11 (novo):** seção 10, composição no quadro 9:16 (zonas seguras de interface, posição dos rostos e dos rótulos).
+- Sotaque das vozes (decisão da direção em 2026-11-30): base em português brasileiro neutro, com nuances cariocas naturais no EP01, sem caricatura; vozes distintas entre si. Entra na seção 8 se a v0.2 for aprovada.
+- Status: continua **proposta**, aguardando aprovação da direção.

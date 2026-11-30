@@ -1,6 +1,6 @@
 # Testes de voz — Rafa, Luana e Dudu (plano v1)
 
-- **Status:** preparação. **Nenhuma amostra foi gravada ou gerada.** Gerar vozes com ferramenta externa ou contratar gravação depende da sua autorização (D12, item 8).
+- **Status:** substituído pela v2 (sotaque e escopo decididos em 2026-11-30). Preparação. **Nenhuma amostra foi gravada ou gerada.** Gerar vozes com ferramenta externa ou contratar gravação depende da sua autorização (D12, item 8).
 - **Objetivo:** você ouvir e comparar amostras antes de escolher as vozes definitivas da série.
 
 ## 1. Uma decisão antes dos testes
