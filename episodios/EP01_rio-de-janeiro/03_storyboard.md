@@ -1,10 +1,10 @@
 # Storyboard — EP01 Rio de Janeiro
 
-> **Status:** aprovado por Jasiele Ferreira em 2026-11-30 (storyboard textual v1). Base: `02_roteiro.md` v1. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
+> **Status:** storyboard textual **v2** (D16, papéis alternados, aprovada em 2026-12-01), aguardando aprovação final de Jasiele Ferreira. A v1, aprovada em 2026-11-30, está em `_arquivo/03_storyboard_v1.md`. Base: `02_roteiro.md` v2. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
 
 ## Ficha
 - Episódio: EP01
-- Roteiro de base: v1
+- Roteiro de base: v2 (D16)
 - Total de cenas: 25 (CENA_001 a CENA_024 geradas + CARTELA_FINAL, feita só na edição e sem ficha)
 - Duração somada: 75 segundos
 - Quadro: vertical 9:16, 1080 x 1920, 30 fps. Área segura: 250 px no topo, 400 px embaixo e 60 px nas laterais livres de texto importante.
@@ -29,12 +29,12 @@
 | CENA_013 | 3,5 | plano_aereo | drone_subida | hora_dourada | Praia de São Conrado até o alto da Pedra Bonita | Luana (pequena) | Plano vertical do episódio: começa sobre a praia de São Conrado, com o guarda-sol amarelo do carrinho 2 pequeno na areia, e sobe rente ao paredão de rocha e mata até o mirante, onde a Luana aparece pequena. Areia provavelmente na sombra da Pedra da Gávea, mar e céu dourados, topo da rocha ainda iluminado (confirmar na T9). Céu limpo, sem nenhum voo. | — |
 | CENA_014 | 2,5 | primeiro_plano | fixo | hora_dourada | Mirante | Luana | Luana baixa o binóculo, sorri e aponta para baixo; óculos redondos na cabeça; contraluz suave do oeste contornando o cabelo. O marcador aparece na tela do celular dela (edição), não sobreposto à imagem. | — |
 | CENA_015 | 3 | plano_aereo | acompanhamento_veiculo | hora_dourada | Estrada à beira-mar (Av. Niemeyer), sentido oeste | Rafa, Dudu | Drone acompanha o carro coral de lado, na estrada entre o paredão de rocha e o mar, em fluxo de trânsito normal, contra o sol (brilho no para-brisa). Rafa ao volante, Dudu no passageiro. Estrada aberta e limpa. Só o cronômetro na faixa de rótulo. | — |
-| CENA_016 | 3 | plano_geral | panoramica | hora_dourada | Avenida da orla de São Conrado | Rafa, Luana, Dudu, ambulante 2 | Panorâmica do carro estacionado na avenida até a areia: a Luana chega a pé pela calçada, vindo da estrada, e entra no banco do passageiro; o Dudu caminha para o carrinho 2 (guarda-sol amarelo liso) na areia. Areia na sombra, mar e céu dourados, luz rebatida quente. | — |
-| CENA_017 | 3 | plano_medio | fixo | hora_dourada | Carrinho 2, areia de São Conrado | Dudu, ambulante 2 | Ambulante 2 (figurante genérico, diferente do ambulante 1 em idade, gênero e tom de pele, uniforme limpo) aperta a mão do Dudu, os dois sorrindo. Copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente. | — |
-| CENA_018 | 2 | detalhe | fixo | hora_dourada | Carrinho 2 | Dudu, ambulante 2 (mãos) | Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos do ambulante para as do Dudu. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Dudu entrega o saquinho à Luana fora de quadro. | — |
+| CENA_016 | 3 | plano_geral | panoramica | hora_dourada | Avenida da orla de São Conrado | Rafa, Luana, Dudu, ambulante 2 | Panorâmica do carro estacionado na avenida até a areia, acompanhando o Rafa, que desce e caminha para o carrinho 2 (guarda-sol amarelo liso), onde a ambulante 2 espera. No começo do plano, a Luana, que chegou pela calçada, entra no banco do passageiro e o Dudu passa para um dos bancos de trás, de cinto. Areia na sombra, mar e céu dourados, luz rebatida quente. | — |
+| CENA_017 | 3 | plano_medio | fixo | hora_dourada | Carrinho 2, areia de São Conrado | Rafa, ambulante 2 | Ambulante 2 (figurante genérico, diferente do ambulante 1 em idade, gênero e tom de pele, uniforme limpo), avisada pela mensagem do Dudu, aperta a mão do Rafa, os dois sorrindo. Copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente. | — |
+| CENA_018 | 2 | detalhe | fixo | hora_dourada | Carrinho 2 | Rafa, ambulante 2 (mãos) | Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos da ambulante para as do Rafa. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Rafa entrega o copo ao Dudu e o saquinho à Luana fora de quadro. | — |
 | CENA_019 | 3 | plano_aereo | acompanhamento_veiculo | hora_dourada | Orla do Leblon e Ipanema, sentido leste | Rafa, Luana, Dudu | Drone à frente do carro, olhando para oeste e recuando na mesma velocidade: o carro coral vem em direção à câmera no trânsito da orla, com Dois Irmãos e o sol baixo em contraluz ao fundo. Rafa ao volante, Luana no passageiro, Dudu atrás, os três de cinto. | — |
-| CENA_020 | 2,5 | plano_conjunto | camera_na_mao_suave | hora_dourada | Dentro do carro | Rafa, Luana, Dudu | Câmera no painel olhando para trás: Rafa e Luana na frente, Dudu atrás entre os dois, no eixo central, todos de cinto. Rafa com as duas mãos no volante, olhando a estrada; Luana segura o saquinho liso de biscoito; Dudu equilibra o copo de mate. Os três riem. Sol atrás do trio, contraluz dourada. | — |
-| CENA_021 | 3 | plano_conjunto | travelling_lateral | hora_dourada | Acesso à Pedra do Arpoador | Rafa, Luana, Dudu, figurantes | Câmera olhando para oeste; travelling lateral da direita para a esquerda acompanha o trio caminhando depressa, sem correr, entre figurantes sentados na rocha. Dudu com o copo de mate, Luana com o saquinho liso de biscoito. Contraluz forte, silhuetas se formando. | — |
+| CENA_020 | 2,5 | plano_conjunto | camera_na_mao_suave | hora_dourada | Dentro do carro | Rafa, Luana, Dudu | Câmera no painel olhando para trás: Rafa e Luana na frente, Dudu num dos bancos de trás (o carro é 2+2), inclinado para o centro do quadro, todos de cinto. Rafa com as duas mãos no volante, olhando a estrada; Luana segura o saquinho liso de biscoito; Dudu equilibra o copo de mate. Os três riem. Sol atrás do trio, contraluz dourada. | — |
+| CENA_021 | 3 | plano_conjunto | travelling_lateral | hora_dourada | Acesso à Pedra do Arpoador | Rafa, Luana, Dudu, figurantes | Câmera olhando para oeste; travelling lateral da direita para a esquerda acompanha o trio caminhando depressa, sem correr, entre figurantes sentados na rocha: o Dudu vai à frente abrindo caminho com o copo de mate; a Luana, com o saquinho liso de biscoito, avista e aponta os três lugares vazios; o Rafa vem logo atrás. Contraluz forte, silhuetas se formando. | — |
 | CENA_022 | 2,5 | plano_geral | fixo | hora_dourada | Horizonte do Arpoador | — | Teleobjetiva (85mm), eixo diferente das cenas 001 e 023: só o sol baixo e nítido encostando na linha do mar, sem pessoas. Cronômetro 00:00 na edição. | R3 (luz) |
 | CENA_023 | 5 | plano_conjunto | fixo | hora_dourada | Pedra do Arpoador | Rafa, Luana, Dudu, figurantes | Mesma posição, lente e eixo da CENA_001: o trio ocupa os três lugares na faixa central do quadro, em silhueta, e aplaude com a multidão; Dudu ergue o copo de mate, Luana ergue o saquinho liso de biscoito. | R3 (luz) |
 | CENA_024 | 5 | plano_aereo | drone_subida | hora_azul | Arpoador e orla de Ipanema, minutos depois | Rafa, Luana, Dudu (pequenos) | Minutos depois: drone sobe da pedra, com o trio pequeno, e revela a orla de Ipanema acendendo em fileira de luzes quentes sobre o mar azul profundo; Dois Irmãos em silhueta. Área central livre para a assinatura. | R4, R12 (licença a confirmar) |
@@ -62,7 +62,7 @@ Um movimento principal por plano, lento e contínuo (bíblia, seção 3). Horizo
 | `travelling_frente` | 006, 012 | Câmera avança estável: embarcada no carro em velocidade de cidade (006) ou atrás da Luana, revelando a vista (012). |
 | `drone_subida` | 007, 013, 024 | Subida vertical pura. 007: zenital o tempo todo. 013: rente ao paredão, da praia ao mirante, com a câmera um pouco inclinada para baixo fixa. 024: da pedra até revelar a orla. |
 | `acompanhamento_veiculo` | 015, 019 | Drone na mesma velocidade do carro: de lado (015) ou à frente, recuando, com o carro vindo para a câmera (019). |
-| `panoramica` | 016 | Pan horizontal da avenida para a areia, acompanhando o Dudu. |
+| `panoramica` | 016 | Pan horizontal da avenida para a areia, acompanhando o Rafa. |
 | `camera_na_mao_suave` | 020 | Câmera no painel olhando para trás, com pequena oscilação orgânica, sem tremor. |
 
 ## Direção de áudio
@@ -73,12 +73,12 @@ Um movimento principal por plano, lento e contínuo (bíblia, seção 3). Horizo
 | Gancho | 001 | Pad suspenso, sem percussão; corta seco no "rebobinar" | Ondas, murmúrio, primeiras palmas; som de fita voltando | — |
 | Chegada | 002–004 | Entra o surdo no corte para a baía; tema principal no cavaquinho | Vento sobre a água; selo "nova região desbloqueada" e som de missão aceita (criados pelo estúdio) | Dudu (003) |
 | Exploração, cidade | 005–007 | Groove completo de samba | Sino do bonde; eco do túnel; motor genérico | Luana (005) |
-| Obstáculo | 008 | Pausa da trilha por 1 tempo (efeito cômico leve) | Burburinho de praia, ondas | — |
+| Obstáculo | 008 | Pausa da trilha por 1 tempo (respiro antes da virada) | Burburinho de praia, ondas | — |
 | Virada | 009 | Trilha volta com o cavaquinho | Som de mensagem enviada | Ambulante 1, Dudu |
 | Floresta | 010–011 | Só textura (cordas, violão), sem percussão | Pássaros, folhas, nota curta de "avistado" | — |
 | Mirante e vertical | 012–014 | Crescendo com percussão entrando aos poucos | Vento forte no plano vertical; vibração do celular | Luana (014) |
-| Estrada e troca | 015–018 | Groove acelerado por camadas, não por andamento | Motor genérico; risadas; gelo no copo | Rafa (016) |
-| Missão | 019–021 | Ponto mais intenso: tutti de percussão | Trânsito ao fundo; multidão; bipes do cronômetro | Luana (020) |
+| Estrada e troca | 015–018 | Groove acelerado por camadas, não por andamento | Motor genérico; risadas; gelo no copo | Dudu (016) |
+| Missão | 019–021 | Ponto mais intenso: tutti de percussão | Trânsito ao fundo; multidão; bipes do cronômetro | Rafa (019), Luana (020) |
 | Pôr do sol | 022 | Silêncio total de meio segundo | Só ondas | — |
 | Recompensa | 023 | Tema completo, tutti | Aplauso coletivo (biblioteca com licença comercial) | — |
 | Fechamento | 024 e cartela | Resolução do tema; acorde final | Cidade à noite, ondas | — |

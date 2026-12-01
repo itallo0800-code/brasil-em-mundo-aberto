@@ -1,7 +1,7 @@
 {
   "id": "CENA_017",
   "episodio": "EP01",
-  "versao": 1,
+  "versao": 2,
   "status": "rascunho",
   "bloco": "exploracao",
   "duracao_s": 3,
@@ -19,15 +19,15 @@
     "enquadramento": "plano_medio",
     "lente_mm": 35,
     "movimento": "fixo",
-    "notas": "Enquadramento em diagonal para não deixar dois rostos lado a lado. Transição de saída: Corte."
+    "notas": "Enquadramento em diagonal para não deixar dois rostos lado a lado. A ambulante já sabia do pedido pela mensagem do Dudu (D16). Transição de saída: Corte."
   },
   "personagens": [
     {
-      "id": "PER_dudu",
+      "id": "PER_rafa",
       "acao": "aperta a mão da ambulante 2, sorrindo"
     }
   ],
-  "acao": "Ambulante 2 (mulher de uns 30 anos, pele morena, coque baixo, uniforme branco liso) aperta a mão do Dudu, os dois sorrindo, em diagonal no quadro. Carrinho com guarda-sol amarelo liso, copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente.",
+  "acao": "Ambulante 2 (mulher de uns 30 anos, pele morena, coque baixo, uniforme branco liso), avisada pela mensagem do Dudu, aperta a mão do Rafa, os dois sorrindo, em diagonal no quadro. Carrinho com guarda-sol amarelo liso, copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente.",
   "texto_na_tela": "COMBO GARANTIDO",
   "audio": {
     "trilha": "Groove acelerado por camadas, não por andamento (samba contemporâneo instrumental original, 100–110 BPM)",
@@ -37,11 +37,11 @@
     "fala": ""
   },
   "prompts": {
-    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — São Conrado sand in shade, vendor cart with a plain yellow umbrella, plain plastic cups and plain metal jugs, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, shaking hands with the vendor, smiling, action: a fictional beach vendor woman around 30, medium brown skin, hair in a low bun, clean plain white uniform shakes hands with the young man across the cart, both smiling, set diagonally in depth, cowboy shot, 35mm lens, static camera, diagonal staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
-    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — São Conrado sand in shade, vendor cart with a plain yellow umbrella, plain plastic cups and plain metal jugs, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, shaking hands with the vendor, smiling, action: a fictional beach vendor woman around 30, medium brown skin, hair in a low bun, clean plain white uniform shakes hands with the young man across the cart, both smiling, set diagonally in depth, cowboy shot, 35mm lens, static camera, diagonal staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 3 seconds",
-    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, printed sandal straps",
-    "imagem_pt": "Tradução resumida (quadro inicial): Ambulante 2 (mulher de uns 30 anos, pele morena, coque baixo, uniforme branco liso) aperta a mão do Dudu, os dois sorrindo, em diagonal no quadro. Carrinho com guarda-sol amarelo liso, copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente.",
-    "video_pt": "Tradução resumida: Ambulante 2 (mulher de uns 30 anos, pele morena, coque baixo, uniforme branco liso) aperta a mão do Dudu, os dois sorrindo, em diagonal no quadro. Carrinho com guarda-sol amarelo liso, copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente. Movimento: fixo; duração 3 s."
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — São Conrado sand in shade, vendor cart with a plain yellow umbrella, plain plastic cups and plain metal jugs, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, shaking hands with the vendor, smiling, action: a fictional beach vendor woman around 30, medium brown skin, hair in a low bun, clean plain white uniform shakes hands with the man across the cart, both smiling, set diagonally in depth, cowboy shot, 35mm lens, static camera, diagonal staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — São Conrado sand in shade, vendor cart with a plain yellow umbrella, plain plastic cups and plain metal jugs, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, shaking hands with the vendor, smiling, action: a fictional beach vendor woman around 30, medium brown skin, hair in a low bun, clean plain white uniform shakes hands with the man across the cart, both smiling, set diagonally in depth, cowboy shot, 35mm lens, static camera, diagonal staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
+    "imagem_pt": "Tradução resumida (quadro inicial): Ambulante 2 (mulher de uns 30 anos, pele morena, coque baixo, uniforme branco liso), avisada pela mensagem do Dudu, aperta a mão do Rafa, os dois sorrindo, em diagonal no quadro. Carrinho com guarda-sol amarelo liso, copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente.",
+    "video_pt": "Tradução resumida: Ambulante 2 (mulher de uns 30 anos, pele morena, coque baixo, uniforme branco liso), avisada pela mensagem do Dudu, aperta a mão do Rafa, os dois sorrindo, em diagonal no quadro. Carrinho com guarda-sol amarelo liso, copos plásticos lisos e galões de metal lisos. Areia na sombra, luz rebatida quente. Movimento: fixo; duração 3 s."
   },
   "referencias": [],
   "aprovacoes": []

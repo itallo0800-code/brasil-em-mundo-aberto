@@ -67,6 +67,7 @@ def montar(raiz: Path, ficha: dict, tipo: str = "imagem") -> tuple[str, str]:
         _base(raiz, "formato"),
     ]
     if tipo == "video":
+        partes[0] = partes[0].replace("cinematic still", "cinematic shot")  # D15
         partes.insert(5, f"camera movement: {MOVIMENTO_EN.get(cam['movimento'], cam['movimento'])}, natural and continuous")
         partes.append(f"duration {ficha['duracao_s']:g} seconds")
     return ", ".join(p for p in partes if p), negativo

@@ -1,7 +1,7 @@
 {
   "id": "CENA_018",
   "episodio": "EP01",
-  "versao": 1,
+  "versao": 2,
   "status": "rascunho",
   "bloco": "exploracao",
   "duracao_s": 2,
@@ -19,15 +19,15 @@
     "enquadramento": "detalhe",
     "lente_mm": 85,
     "movimento": "fixo",
-    "notas": "Entre esta cena e a 019, o Dudu entrega o saquinho à Luana fora de quadro. Transição de saída: Corte."
+    "notas": "Entre esta cena e a 019, o Rafa entrega o copo ao Dudu e o saquinho à Luana fora de quadro (D16). Transição de saída: Corte."
   },
   "personagens": [
     {
-      "id": "PER_dudu",
+      "id": "PER_rafa",
       "acao": "só as mãos, recebendo o copo de mate e o saquinho"
     }
   ],
-  "acao": "Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos do ambulante para as do Dudu. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Dudu entrega o saquinho à Luana fora de quadro.",
+  "acao": "Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos da ambulante para as do Rafa. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Rafa entrega o copo ao Dudu e o saquinho à Luana fora de quadro.",
   "texto_na_tela": "",
   "audio": {
     "trilha": "Groove acelerado por camadas, não por andamento (samba contemporâneo instrumental original, 100–110 BPM)",
@@ -37,11 +37,11 @@
     "fala": ""
   },
   "prompts": {
-    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — warm blurred beach background, action: a plain plastic cup of iced mate tea with droplets and a plain unprinted biscuit bag passing from a medium brown-skinned woman's hands to a Black man's hands, golden glow from the sky reflected in the drink, extreme close-up detail, 85mm lens, static camera, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
-    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — warm blurred beach background, action: a plain plastic cup of iced mate tea with droplets and a plain unprinted biscuit bag passing from a medium brown-skinned woman's hands to a Black man's hands, golden glow from the sky reflected in the drink, extreme close-up detail, 85mm lens, static camera, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 2 seconds",
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — warm blurred beach background, action: a plain plastic cup of iced mate tea with droplets and a plain unprinted biscuit bag passing from a medium brown-skinned woman's hands to a tan brown-skinned man's hands, black tank top strap at the frame edge, golden glow from the sky reflected in the drink, extreme close-up detail, 85mm lens, static camera, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — warm blurred beach background, action: a plain plastic cup of iced mate tea with droplets and a plain unprinted biscuit bag passing from a medium brown-skinned woman's hands to a tan brown-skinned man's hands, black tank top strap at the frame edge, golden glow from the sky reflected in the drink, extreme close-up detail, 85mm lens, static camera, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 2 seconds",
     "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
-    "imagem_pt": "Tradução resumida (quadro inicial): Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos do ambulante para as do Dudu. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Dudu entrega o saquinho à Luana fora de quadro.",
-    "video_pt": "Tradução resumida: Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos do ambulante para as do Dudu. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Dudu entrega o saquinho à Luana fora de quadro. Movimento: fixo; duração 2 s."
+    "imagem_pt": "Tradução resumida (quadro inicial): Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos da ambulante para as do Rafa. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Rafa entrega o copo ao Dudu e o saquinho à Luana fora de quadro.",
+    "video_pt": "Tradução resumida: Copo plástico liso de mate com gelo e saquinho liso de biscoito passam das mãos da ambulante para as do Rafa. Gotas no copo; o brilho dourado do mate vem do reflexo do céu. Entre esta cena e a 019, o Rafa entrega o copo ao Dudu e o saquinho à Luana fora de quadro. Movimento: fixo; duração 2 s."
   },
   "referencias": [],
   "aprovacoes": []

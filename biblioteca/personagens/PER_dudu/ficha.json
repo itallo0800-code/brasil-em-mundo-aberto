@@ -2,12 +2,12 @@
   "id": "PER_dudu",
   "nome": "Dudu",
   "status": "aprovado",
-  "papel": "Alívio cômico",
+  "papel": "Negociador",
   "idade_aparente": "cerca de 25 anos",
   "personalidade": [
     "esperto",
-    "sempre com fome",
-    "faz amizade com todo mundo"
+    "faz amizade com todo mundo",
+    "resolve a logística da missão"
   ],
   "aparencia": {
     "pele": "negra",
