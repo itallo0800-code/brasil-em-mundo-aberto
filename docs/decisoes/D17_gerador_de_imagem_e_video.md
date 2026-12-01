@@ -73,3 +73,30 @@ Valores sem IOF, câmbio ou impostos.
 - Runway, Termos de Uso (23/10/2026): https://runway.com/terms-of-use
 - Lovable, preços: https://lovable.dev/pricing ; IA: https://docs.lovable.dev/features/ai
 - Kling, planos: https://app.klingai.com/global/membership/membership-plan (não lida, bloqueio de leitura automática)
+
+## 7. Lovable: modelos, preços e uso comercial (atualização de 2026-12-01)
+Fonte: resposta do assistente da Lovable colada por Jasiele Ferreira em 2026-12-01, com preços do catálogo de geração da Lovable consultados nessa data. **Não é a página pública de preços**; conferir de novo antes de pagar.
+
+**Modelos já usados por ela na Lovable:**
+- Clipe da cena 003: Google **Gemini Omni 1.1 Flash**.
+- Vozes de Rafa, Luana, Dudu e ambulante (D14): Google **Gemini 3.1 Flash TTS Preview**.
+- Narração de um curta: OpenAI gpt-4o-mini-tts. Música: Google Lyria 3 (preview).
+- Imagens da cena 003: o modelo **não pôde ser confirmado** pelos registros da Lovable.
+
+**Preços (créditos Lovable):**
+- Imagem: Gemini 3.1 Flash Image 0,28 (1K) / 0,41 (2K); GPT Image 2.5 Sunburst até 0,22; Gemini 3 Pro Image 0,63 (1K–2K).
+- Vídeo, por segundo gerado: Gemini Omni 1.1 Flash ≈ 0,40 (720p) / 0,60 (1080p), entradas à parte; Veo 3.1 Fast 0,40 (720p) / 0,50 (1080p); Veo 3.1 ≈ 1,60.
+- Valor do crédito: segundo a Lovable, os créditos dos planos mensais Pro e Business equivalem ao preço de lista do fornecedor. Pelo plano Pro (US$ 25 por 100 créditos), **1 crédito ≈ US$ 0,25**; no plano anual sai mais barato. Isso confere com o Veo 3.1 Fast: 0,50 crédito ≈ US$ 0,12 por segundo, o preço do Google.
+- Os preços cobrem só a geração; planejamento, edição e novas tentativas feitas pelo agente da Lovable consomem créditos à parte.
+
+**Estimativa do EP01 na Lovable** (mesma base da seção 1: cerca de 100 imagens e 360 s de vídeo, com 3 tentativas por cena):
+| Combinação | Imagens | Vídeo | Total | ≈ US$ (1 crédito = US$ 0,25) |
+| --- | --- | --- | --- | --- |
+| Gemini 3.1 Flash Image 1K + Gemini Omni 1.1 Flash 1080p (o que foi testado) | 28 | 216 | **244 créditos** | ≈ US$ 61 |
+| Gemini 3.1 Flash Image 1K + Veo 3.1 Fast 1080p | 28 | 180 | 208 créditos | ≈ US$ 52 |
+| Mesma do teste, com 2 tentativas por cena | 19 | 144 | 163 créditos | ≈ US$ 41 |
+Acrescentar uma margem de cerca de 20% para o trabalho do agente e as entradas de imagem do Omni. Valores sem IOF e câmbio. O plano Pro traz 100 créditos por mês; o restante viria de recargas.
+
+**Uso comercial:** pelos Termos da Lovable, entre ela e o cliente, o resultado gerado é do cliente, sujeito a direitos de terceiros; o guia de propriedade da Lovable permite uso comercial. Os termos do Google para a Gemini API dizem que o Google não reivindica o conteúdo. "Preview" não significa automaticamente não comercial, mas recursos preview podem mudar ou ser descontinuados sem as garantias normais. Guardar com cada geração o nome do modelo e os termos vigentes.
+
+**Comparação:** a Lovable sai um pouco mais cara que a Runway Pro (≈ US$ 34 + créditos) e que o Google direto (≈ US$ 33–47), mas foi a única ferramenta testada que acertou personagens e carro, e concentra imagem, vídeo e vozes num só lugar, já conhecido por Jasiele.
