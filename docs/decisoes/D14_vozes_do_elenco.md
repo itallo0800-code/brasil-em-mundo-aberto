@@ -26,4 +26,5 @@ As vozes abertas dos testes ficam como reserva.
    - **Recomendação:** marcar os vídeos como "contém vozes geradas por IA" na descrição e no rótulo de conteúdo sintético das plataformas, e guardar o nome do modelo e a data de cada geração. Até a confirmação acima, as vozes valem para produção interna e avaliação.
 2. **Marca:** a amostra do ambulante cita "biscoito Globo". Nas falas finais, a marca sai (aprovado por Jasiele em 2026-11-30); usar "biscoito de polvilho".
 3. Revisar com `revisor-conformidade` quando a origem for confirmada.
+5. **Modelo confirmado (2026-12-01):** segundo a Lovable, as vozes do elenco foram geradas com **Google Gemini 3.1 Flash TTS Preview**. É modelo preview: pode mudar ou ser descontinuado; não há restrição geral de uso comercial nos termos consultados (detalhes na D17, seção 7). Guardar o nome do modelo com os arquivos.
 4. **Falas que mudaram com a D16 (2026-12-01):** a fala da cena 003 ("Pôr do sol sem mate com biscoito? Não dá.") passou para o Rafa e precisa ser gerada na voz dele (05, toma 2). A fala do Dudu na cena 016 já chegou (06). O "Partiu!" do Rafa na cena 019 sai do áudio existente, na edição.
