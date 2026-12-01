@@ -1,6 +1,6 @@
 # Storyboard — EP01 Rio de Janeiro
 
-> **Status:** storyboard textual **v2** (D16, papéis alternados, aprovada em 2026-12-01), aguardando aprovação final de Jasiele Ferreira. A v1, aprovada em 2026-11-30, está em `_arquivo/03_storyboard_v1.md`. Base: `02_roteiro.md` v2. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
+> **Status:** storyboard textual **v2** (D16, papéis alternados, aprovada em 2026-12-01), **aprovado por Jasiele Ferreira em 2026-12-01** (cartão de decisão, após as correções da D16). A v1, aprovada em 2026-11-30, está em `_arquivo/03_storyboard_v1.md`. Base: `02_roteiro.md` v2. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
 
 ## Ficha
 - Episódio: EP01

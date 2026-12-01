@@ -1,6 +1,6 @@
 # Roteiro — EP01 Rio de Janeiro
 
-> **Status:** roteiro técnico **v2** (D16, papéis alternados, aprovada em 2026-12-01), aguardando aprovação final de Jasiele Ferreira. A v1, aprovada em 2026-11-30, está em `_arquivo/02_roteiro_v1.md`. Narrativa aprovada na decisão D12. Proposta narrativa de origem: `rascunhos/02_conceito_narrativo_v2.md`.
+> **Status:** roteiro técnico **v2** (D16, papéis alternados, aprovada em 2026-12-01), **aprovado por Jasiele Ferreira em 2026-12-01** (cartão de decisão, após as correções da D16). A v1, aprovada em 2026-11-30, está em `_arquivo/02_roteiro_v1.md`. Narrativa aprovada na decisão D12. Proposta narrativa de origem: `rascunhos/02_conceito_narrativo_v2.md`.
 
 ## Ficha
 - Episódio: EP01
