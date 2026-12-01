@@ -1,7 +1,8 @@
 # D17 — Ferramenta de geração de imagem e vídeo (proposta)
 
 - **Data:** 2026-12-01
-- **Status:** proposta, aguardando escolha de Jasiele Ferreira. **Nada foi gerado, nenhuma conta foi criada e nada foi gasto.**
+- **Status:** em 2026-12-01 Jasiele Ferreira escolheu "Teste grátis na Runway" (cartão de decisão): só 1 imagem e 1 clipe da CENA_003, no plano Free, feitos por ela (guia em `episodios/EP01_rio-de-janeiro/rascunhos/teste_runway_cena003_v1.md`). O episódio inteiro e qualquer pagamento seguem sem autorização. Texto original da proposta abaixo.
+- **Status anterior:** proposta, aguardando escolha de Jasiele Ferreira. **Nada foi gerado, nenhuma conta foi criada e nada foi gasto.**
 - **Contexto:** o EP01 está em `pronto_para_geracao` (pacote de 48 prompts aprovado). Jasiele escreveu "está autorizado começar o pacote". Como o pacote já existe, este documento prepara a escolha da ferramenta. Essa frase não vale como autorização para gerar nem para pagar: a Missão 001 termina em `pronto_para_geracao`, e gerar (mesmo de graça) exige uma nova missão aprovada por ela.
 - **Pesquisa:** páginas oficiais lidas em 2026-12-01 (seção 6). Preços mudam; conferir de novo antes de pagar. Onde a página não mostrou o dado, está escrito **não verificado**.
 
