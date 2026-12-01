@@ -1,0 +1,44 @@
+{
+  "id": "CENA_002",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "chegada",
+  "duracao_s": 4.5,
+  "locacao": {
+    "nome": "Baía de Guanabara e Pão de Açúcar",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Baía de Guanabara e Pão de Açúcar"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_aereo",
+    "lente_mm": 16,
+    "movimento": "drone_avanco",
+    "notas": "Câmera baixa sobre a água; o Pão de Açúcar só ocupa a vertical no fim do avanço. Transição de saída: Corte no tempo. Referência do briefing: R1, R2."
+  },
+  "personagens": [],
+  "acao": "Drone baixo parte da enseada de Botafogo e avança rumo leste-sudeste para o Pão de Açúcar, com o sol atrás da câmera iluminando a face da rocha (gnaisse cinza-rosado, arredondada, nada no topo). O monólito termina ocupando a vertical do quadro; o cabo cruza em diagonal e uma cabine fictícia de desenho próprio (retangular com cantos arredondados, coral e branca, opaca, janelas largas, sem marca) entra pela direita. Prédios brancos baixos na orla, maresia separando os planos.",
+  "texto_na_tela": "NOVA REGIÃO DESBLOQUEADA",
+  "audio": {
+    "trilha": "Entra o surdo no corte; tema principal no cavaquinho (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "Entrada da trilha",
+      "som do selo"
+    ],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Baía de Guanabara e Pão de Açúcar, Rio de Janeiro, Brazil — Guanabara Bay seen from Botafogo cove, Sugarloaf Mountain ahead: rounded pinkish-grey granite-gneiss dome with a bare rounded summit, low white buildings along the shore, action: flying low over calm water from Botafogo cove toward the sunlit rock face, the dome still distant in the upper middle third, low aerial shot, 16mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Baía de Guanabara e Pão de Açúcar, Rio de Janeiro, Brazil — Guanabara Bay seen from Botafogo cove, Sugarloaf Mountain ahead: rounded pinkish-grey granite-gneiss dome with a bare rounded summit, low white buildings along the shore, action: drone flying low over the water heading east-southeast with the sun behind the camera, the rock face lit warm, the dome grows until it fills the vertical frame; a thin cable line crosses diagonally and an original fictional cable car cabin enters from the right: compact rectangular cabin with rounded corners, matte coral-and-white body, wide tinted windows, plain unmarked; sea haze separating the planes, low aerial shot, 16mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 4.5 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, yellow-framed spherical cable car",
+    "imagem_pt": "Tradução resumida (quadro inicial): Drone baixo parte da enseada de Botafogo e avança rumo leste-sudeste para o Pão de Açúcar, com o sol atrás da câmera iluminando a face da rocha (gnaisse cinza-rosado, arredondada, nada no topo). O monólito termina ocupando a vertical do quadro; o cabo cruza em diagonal e uma cabine fictícia de desenho próprio (retangular com cantos arredondados, coral e branca, opaca, janelas largas, sem marca) entra pela direita. Prédios brancos baixos na orla, maresia separando os planos.",
+    "video_pt": "Tradução resumida: Drone baixo parte da enseada de Botafogo e avança rumo leste-sudeste para o Pão de Açúcar, com o sol atrás da câmera iluminando a face da rocha (gnaisse cinza-rosado, arredondada, nada no topo). O monólito termina ocupando a vertical do quadro; o cabo cruza em diagonal e uma cabine fictícia de desenho próprio (retangular com cantos arredondados, coral e branca, opaca, janelas largas, sem marca) entra pela direita. Prédios brancos baixos na orla, maresia separando os planos. Movimento: drone_avanco; duração 4.5 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

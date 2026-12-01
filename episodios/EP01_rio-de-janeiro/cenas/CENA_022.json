@@ -1,0 +1,43 @@
+{
+  "id": "CENA_022",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "missao",
+  "duracao_s": 2.5,
+  "locacao": {
+    "nome": "Horizonte do Arpoador",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Horizonte do Arpoador"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_geral",
+    "lente_mm": 85,
+    "movimento": "fixo",
+    "notas": "Exceção de 85mm em plano aberto (bíblia v0.2, seção 3): comprime horizonte e silhuetas contra o sol baixo; no quadro vertical cobre cerca de 14° na horizontal. Eixo diferente das cenas 001 e 023. Transição de saída: Corte seco. Referência do briefing: R3 (luz)."
+  },
+  "personagens": [],
+  "acao": "Teleobjetiva (85mm), eixo diferente das cenas 001 e 023: só o sol baixo e nítido encostando na linha do mar, sem pessoas. Cronômetro 00:00 na edição.",
+  "texto_na_tela": "00:00",
+  "audio": {
+    "trilha": "Silêncio total de meio segundo (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "Meio segundo de silêncio"
+    ],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Horizonte do Arpoador, Rio de Janeiro, Brazil — empty sea horizon seen from Arpoador, action: the sharp low sun disc touching the sea line, empty sea horizon, horizon line in the middle third, telephoto shot, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Horizonte do Arpoador, Rio de Janeiro, Brazil — empty sea horizon seen from Arpoador, action: the sharp low sun disc touching the sea line, empty sea horizon, horizon line in the middle third, telephoto shot, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 2.5 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
+    "imagem_pt": "Tradução resumida (quadro inicial): Teleobjetiva (85mm), eixo diferente das cenas 001 e 023: só o sol baixo e nítido encostando na linha do mar, sem pessoas. Cronômetro 00:00 na edição.",
+    "video_pt": "Tradução resumida: Teleobjetiva (85mm), eixo diferente das cenas 001 e 023: só o sol baixo e nítido encostando na linha do mar, sem pessoas. Cronômetro 00:00 na edição. Movimento: fixo; duração 2.5 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

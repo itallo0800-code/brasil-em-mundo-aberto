@@ -1,0 +1,48 @@
+{
+  "id": "CENA_012",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "exploracao",
+  "duracao_s": 2.5,
+  "locacao": {
+    "nome": "Mirante da Pedra Bonita",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Mirante da Pedra Bonita"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_americano",
+    "lente_mm": 24,
+    "movimento": "travelling_frente",
+    "notas": "Câmera seguindo atrás dela, no passo dela. Transição de saída: Corte."
+  },
+  "personagens": [
+    {
+      "id": "PER_luana",
+      "acao": "caminha até o mirante e para longe da borda; binóculo no pescoço, óculos na cabeça, celular vibrando na mão"
+    }
+  ],
+  "acao": "Câmera atrás da Luana avança com ela; a vista de mata e mar se abre à frente enquanto ela para a uma distância segura da borda. Binóculo pendurado no pescoço, óculos redondos na cabeça, celular liso na mão vibrando.",
+  "texto_na_tela": "PEDRA BONITA",
+  "audio": {
+    "trilha": "Crescendo com percussão entrando aos poucos (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "Vento, vibração do celular"
+    ],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Mirante da Pedra Bonita, Rio de Janeiro, Brazil — rocky summit lookout high above São Conrado, open rock, forest and sea view opening ahead, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, seen from behind, walking to the lookout and stopping well back from the edge, binoculars hanging from her neck, round sunglasses pushed up on her head, holding a plain buzzing smartphone, action: she stops well back from the edge as the view opens, cowboy shot, 24mm lens, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Mirante da Pedra Bonita, Rio de Janeiro, Brazil — rocky summit lookout high above São Conrado, open rock, forest and sea view opening ahead, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, seen from behind, walking to the lookout and stopping well back from the edge, binoculars hanging from her neck, round sunglasses pushed up on her head, holding a plain buzzing smartphone, action: follow shot from behind at her walking pace, moving forward with her as the view opens, she stops well back from the edge, cowboy shot, 24mm lens, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 2.5 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, launch ramp, wooden ramp, kites",
+    "imagem_pt": "Tradução resumida (quadro inicial): Câmera atrás da Luana avança com ela; a vista de mata e mar se abre à frente enquanto ela para a uma distância segura da borda. Binóculo pendurado no pescoço, óculos redondos na cabeça, celular liso na mão vibrando.",
+    "video_pt": "Tradução resumida: Câmera atrás da Luana avança com ela; a vista de mata e mar se abre à frente enquanto ela para a uma distância segura da borda. Binóculo pendurado no pescoço, óculos redondos na cabeça, celular liso na mão vibrando. Movimento: travelling_frente; duração 2.5 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}
