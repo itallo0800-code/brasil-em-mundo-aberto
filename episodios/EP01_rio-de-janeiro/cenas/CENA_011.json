@@ -1,0 +1,43 @@
+{
+  "id": "CENA_011",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "exploracao",
+  "duracao_s": 1.5,
+  "locacao": {
+    "nome": "Floresta da Tijuca, galho",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Galho na mata"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "detalhe",
+    "lente_mm": 85,
+    "movimento": "fixo",
+    "notas": "Transição de saída: Corte."
+  },
+  "personagens": [],
+  "acao": "Sagui num galho, olhando para a câmera, fundo verde desfocado com pontos de luz. Animal natural, sem comida humana.",
+  "texto_na_tela": "AVISTADO: SAGUI",
+  "audio": {
+    "trilha": "Só textura (cordas, violão), sem percussão (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "Pássaros, nota curta"
+    ],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Atlantic Forest, Rio de Janeiro, Brazil — green forest background with soft bokeh, action: a wild marmoset on a bare branch looking at the camera, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, soft dappled light, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Atlantic Forest, Rio de Janeiro, Brazil — green forest background with soft bokeh, action: a wild marmoset on a bare branch looking at the camera, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, soft dappled light, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 1.5 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
+    "imagem_pt": "Tradução resumida (quadro inicial): Sagui num galho, olhando para a câmera, fundo verde desfocado com pontos de luz. Animal natural, sem comida humana.",
+    "video_pt": "Tradução resumida: Sagui num galho, olhando para a câmera, fundo verde desfocado com pontos de luz. Animal natural, sem comida humana. Movimento: fixo; duração 1.5 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "CENA_001",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "gancho",
+  "duracao_s": 3,
+  "locacao": {
+    "nome": "Pedra do Arpoador",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Pedra do Arpoador, sol baixo sobre o mar"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_conjunto",
+    "lente_mm": 85,
+    "movimento": "fixo",
+    "notas": "Exceção de 85mm em plano aberto (bíblia v0.2, seção 3): comprime horizonte e silhuetas contra o sol baixo; no quadro vertical cobre cerca de 14° na horizontal. Mesma posição, lente, eixo e altura de horizonte da CENA_023 (rima visual). Transição de saída: \"Rebobinar\" (teleporte 1 de 2). Referência do briefing: R3 (luz)."
+  },
+  "personagens": [],
+  "acao": "Teleobjetiva (85mm) comprimindo o horizonte: sol baixo e nítido sobre a linha do mar, no terço central; figurantes vestidos, em silhueta, começando a aplaudir. Os três lugares vazios ficam na faixa central do quadro (acima de cerca de 1500 px), com a rocha escura embaixo como base, fora da área de interface. Sem morros no quadro. Céu laranja e âmbar, maresia leve.",
+  "texto_na_tela": "RIO DE JANEIRO / CADÊ ELES?",
+  "audio": {
+    "trilha": "Pad suspenso, sem percussão; corta seco no rebobinar (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "Ondas, murmúrio, primeiras palmas"
+    ],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Pedra do Arpoador, Rio de Janeiro, Brazil — Arpoador rock at the tip of Ipanema beach, dark rounded granite rock above the open sea, open sea horizon only, action: dressed beachgoers in silhouette sitting on the rock begin to applaud, three empty spots on the rock in the middle third of the frame above the lower interface band, dark rock as a base at the bottom, sharp low sun disc just touching the sea line in the central third, orange and amber sky, light sea haze, level horizon in the middle third, full group shot, telephoto 85mm lens, fixed camera facing west, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Pedra do Arpoador, Rio de Janeiro, Brazil — Arpoador rock at the tip of Ipanema beach, dark rounded granite rock above the open sea, open sea horizon only, action: dressed beachgoers in silhouette sitting on the rock begin to applaud, three empty spots on the rock in the middle third of the frame above the lower interface band, dark rock as a base at the bottom, sharp low sun disc just touching the sea line in the central third, orange and amber sky, light sea haze, level horizon in the middle third, full group shot, telephoto 85mm lens, fixed camera facing west, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
+    "imagem_pt": "Tradução resumida (quadro inicial): Teleobjetiva (85mm) comprimindo o horizonte: sol baixo e nítido sobre a linha do mar, no terço central; figurantes vestidos, em silhueta, começando a aplaudir. Os três lugares vazios ficam na faixa central do quadro (acima de cerca de 1500 px), com a rocha escura embaixo como base, fora da área de interface. Sem morros no quadro. Céu laranja e âmbar, maresia leve.",
+    "video_pt": "Tradução resumida: Teleobjetiva (85mm) comprimindo o horizonte: sol baixo e nítido sobre a linha do mar, no terço central; figurantes vestidos, em silhueta, começando a aplaudir. Os três lugares vazios ficam na faixa central do quadro (acima de cerca de 1500 px), com a rocha escura embaixo como base, fora da área de interface. Sem morros no quadro. Céu laranja e âmbar, maresia leve. Movimento: fixo; duração 3 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

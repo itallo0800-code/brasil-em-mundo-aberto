@@ -17,5 +17,7 @@ Cada decisão aprovada vira um arquivo `Dnn_titulo.md` com data, contexto, opç�
 | D11 | Tempos dos blocos em episódios com menos de 90 s | aprovada (texto em D13, aprovado em 2026-11-30) | 2026-11-30 |
 | D12 | Direcionamentos do EP01 Rio de Janeiro | aprovada | 2026-11-30 |
 | D13 | Bíblia cinematográfica v0.2 | aprovada | 2026-11-30 |
+| D14 | Vozes do elenco | escolhida, com pendências de licença | 2026-11-30 |
+| D15 | Ajustes no estilo base dos prompts | proposta | 2026-12-01 |
 
 Todas as decisões D1 a D10 foram aprovadas por Jasiele Ferreira em 2026-11-30 (D1 a D7 aceitando as recomendações da proposta de arquitetura da Missão 001; D8 a D10 em resposta direta).

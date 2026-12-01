@@ -1,0 +1,54 @@
+{
+  "id": "CENA_016",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "exploracao",
+  "duracao_s": 3,
+  "locacao": {
+    "nome": "Avenida da orla de São Conrado",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Avenida da orla de São Conrado"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_geral",
+    "lente_mm": 24,
+    "movimento": "panoramica",
+    "notas": "A chegada da Luana fica no começo do plano; a panorâmica acompanha o Dudu. Transição de saída: Corte."
+  },
+  "personagens": [
+    {
+      "id": "PER_rafa",
+      "acao": "ao volante do carro estacionado, de cinto"
+    },
+    {
+      "id": "PER_luana",
+      "acao": "chega a pé pela calçada e entra no banco do passageiro; binóculo no pescoço, óculos na cabeça"
+    },
+    {
+      "id": "PER_dudu",
+      "acao": "caminha para o carrinho 2 na areia"
+    }
+  ],
+  "acao": "Panorâmica do carro estacionado na avenida até a areia, acompanhando o Dudu até o carrinho 2 (guarda-sol amarelo liso), onde a ambulante 2 espera. No começo do plano, a Luana, que chegou a pé pela calçada, entra no banco do passageiro. Areia na sombra, mar e céu dourados, luz rebatida quente.",
+  "texto_na_tela": "",
+  "audio": {
+    "trilha": "Groove acelerado por camadas, não por andamento (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [],
+    "fala": "Rafa (voz D14 05-rafa-carioca-toma-2): \"Partiu, Dudu!\""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Avenida da orla de São Conrado, Rio de Janeiro, Brazil — São Conrado beachfront avenue and sand, sand in shade, sea and sky golden, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, at the wheel of the parked convertible, seat belt on, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, getting into the passenger seat, binoculars hanging from her neck, round sunglasses pushed up on her head, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, walking toward the vendor cart on the sand, action: the convertible parked on the avenue, the woman getting into the passenger seat, the young man starting to walk toward the sand, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, wide shot, 24mm lens, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, recognizable Brazilian architecture, realistic global illumination, volumetric light, dramatic sky with large clouds, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Avenida da orla de São Conrado, Rio de Janeiro, Brazil — São Conrado beachfront avenue and sand, sand in shade, sea and sky golden, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, at the wheel of the parked convertible, seat belt on, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, getting into the passenger seat, binoculars hanging from her neck, round sunglasses pushed up on her head, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, walking toward the vendor cart on the sand, action: slow pan following the young man from the parked convertible to a vendor cart with a plain yellow umbrella on the sand, where a fictional beach vendor woman around 30, medium brown skin, hair in a low bun, clean plain white uniform waits; at the start of the shot the woman gets into the passenger seat, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, wide shot, 24mm lens, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, subject centered in the middle third, strong vertical lines, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car, printed sandal straps",
+    "imagem_pt": "Tradução resumida (quadro inicial): Panorâmica do carro estacionado na avenida até a areia, acompanhando o Dudu até o carrinho 2 (guarda-sol amarelo liso), onde a ambulante 2 espera. No começo do plano, a Luana, que chegou a pé pela calçada, entra no banco do passageiro. Areia na sombra, mar e céu dourados, luz rebatida quente.",
+    "video_pt": "Tradução resumida: Panorâmica do carro estacionado na avenida até a areia, acompanhando o Dudu até o carrinho 2 (guarda-sol amarelo liso), onde a ambulante 2 espera. No começo do plano, a Luana, que chegou a pé pela calçada, entra no banco do passageiro. Areia na sombra, mar e céu dourados, luz rebatida quente. Movimento: panoramica; duração 3 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}
