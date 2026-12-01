@@ -1,7 +1,7 @@
 # D16 — Papéis alternados no elenco (proposta)
 
 - **Data:** 2026-12-01
-- **Status:** aprovada por Jasiele Ferreira em 2026-12-01 (card "Aprovar a D16"). Aplicada no roteiro v2, no storyboard v2, nas fichas 016–019, 021 e 023 (v1 em `episodios/EP01_rio-de-janeiro/_arquivo/cenas_v1/`), na ficha do Dudu v2 e na bíblia v0.3. Roteiro e storyboard v2 aguardam a aprovação final dela.
+- **Status:** aprovada por Jasiele Ferreira em 2026-12-01 (card "Aprovar a D16"). Aplicada no roteiro v2, no storyboard v2, nas fichas 016–019, 021 e 023 (v1 em `episodios/EP01_rio-de-janeiro/_arquivo/cenas_v1/`), na ficha do Dudu v2 e na bíblia v0.3. Pendências corrigidas no mesmo dia (seção final): ficha do Dudu v3 e 12 fichas de cena atualizadas. Roteiro e storyboard v2 aguardam a aprovação final dela.
 - **Problema:** no EP01, o Dudu, único personagem negro do trio, é sempre quem busca a comida e quem vai de passageiro, inclusive no banco de trás.
 
 ## Ajuste mínimo no EP01 (4 cenas, mesma duração e mesma história)
@@ -28,9 +28,12 @@ Como o Rafa perderia a única fala dele ("Partiu, Dudu!"), ele passa a dizer só
 ## Se aprovada
 Crio as versões v2 do roteiro, do storyboard, das fichas 016–019, 021 e 023 e da ficha do Dudu (as v1 ficam guardadas), atualizo a bíblia para v0.3 com a regra acima e rodo as revisões e o validador antes de pedir sua aprovação final.
 
-## Pendências levantadas na revisão (para decidir)
-1. **Áudio:** gerar a fala nova do Dudu ("Vai lá, Rafa, ela já separou o nosso!") na voz 03-dudu-carioca; cortar o "Partiu!" do áudio do Rafa.
-2. **Fala da cena 003:** "Pôr do sol sem mate com biscoito? Não dá." ainda liga o Dudu à comida. Opção: passar a fala para o Rafa (exige nova geração na voz dele).
-3. **Descrição fixa dos personagens:** só o Dudu leva rótulo racial ("Black Brazilian man"); Rafa e Luana são descritos pelo tom de pele. Opção: descrever os três do mesmo jeito.
-4. **Figurino:** só o Dudu usa chinelo e boné; Rafa e Luana têm tênis, óculos e corrente. Avaliar se lê como marcador de classe.
-5. **Rafa "dirige tudo que tem roda"** em `docs/03_personagens.md` contradiz a regra de alternar quem dirige; registrar no briefing do EP02 que outro personagem dirige.
+## Pendências da revisão: resolvidas em 2026-12-01
+Jasiele pediu: "Corrija conforme a nova regra, pode inverter os papéis referentes ao Dudu".
+1. **Áudio:** fala nova do Dudu recebida (`rascunhos/vozes_escolhidas/06-dudu-carioca-fala-nova.mp3`). O "Partiu!" do Rafa (cena 019) sai do áudio já existente do Rafa, cortado na edição.
+2. **Fala da cena 003:** passou para o **Rafa** ("Pôr do sol sem mate com biscoito? Não dá."). Falta gerar essa fala na voz do Rafa.
+3. **Descrição fixa:** o Dudu passa a ser descrito pelo tom de pele ("dark brown skin"), no mesmo padrão do Rafa e da Luana.
+4. **Figurino:** o chinelo do Dudu vira tênis de lona cinza liso. O boné verde-escuro fica como marca dele, como os óculos do Rafa e da Luana.
+5. **Rafa:** "dirige tudo que tem roda" virou "adora dirigir". Quem dirige reveza entre os três ao longo da série.
+
+Ficha do Dudu v3 (v1 e v2 em `biblioteca/personagens/PER_dudu/_arquivo/`). Fichas de cena 003, 005, 007, 008, 009, 015, 016, 019, 020, 021, 023 e 024 regeneradas com a versão subida; as anteriores estão em `episodios/EP01_rio-de-janeiro/_arquivo/cenas_pre_dudu_v3/`.

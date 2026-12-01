@@ -1,6 +1,6 @@
 # Roteiro — EP01 Rio de Janeiro
 
-> **Status:** roteiro técnico **v2** (D16, papéis alternados, aprovada em 2026-12-01), aguardando aprovação final de Jasiele Ferreira. A v1, aprovada em 2026-11-30, está em `_arquivo/02_roteiro_v1.md`. Narrativa aprovada na decisão D12. Proposta narrativa de origem: `rascunhos/02_conceito_narrativo_v2.md`.
+> **Status:** roteiro técnico **v2** (D16, papéis alternados, aprovada em 2026-12-01), **aprovado por Jasiele Ferreira em 2026-12-01** (cartão de decisão, após as correções da D16). A v1, aprovada em 2026-11-30, está em `_arquivo/02_roteiro_v1.md`. Narrativa aprovada na decisão D12. Proposta narrativa de origem: `rascunhos/02_conceito_narrativo_v2.md`.
 
 ## Ficha
 - Episódio: EP01
@@ -26,7 +26,7 @@
 | Bloco | Início (s) | Fim (s) | O que se vê | Narração / fala | Texto na tela |
 | --- | --- | --- | --- | --- | --- |
 | Gancho | 0 | 3 | Flash-forward do clímax no Arpoador, três lugares vazios (cena 01) | — | RIO DE JANEIRO / CADÊ ELES? |
-| Chegada | 3 | 13 | Voo sobre a Baía de Guanabara até o Pão de Açúcar com cabine fictícia; trio na Praça Mauá; mapa no celular divide a missão (cenas 02–04) | Dudu: "Pôr do sol sem mate com biscoito? Não dá." | NOVA REGIÃO DESBLOQUEADA / 45 MIN ANTES / PÔR DO SOL EM 45:00 |
+| Chegada | 3 | 13 | Voo sobre a Baía de Guanabara até o Pão de Açúcar com cabine fictícia; trio na Praça Mauá; mapa no celular divide a missão (cenas 02–04) | Rafa: "Pôr do sol sem mate com biscoito? Não dá." | NOVA REGIÃO DESBLOQUEADA / 45 MIN ANTES / PÔR DO SOL EM 45:00 |
 | Exploração | 13 | 51 | Lapa e bonde; Copacabana: o mate acabou; Dudu consegue a pista com o ambulante; Luana na Floresta da Tijuca e no mirante da Pedra Bonita confirma o carrinho em São Conrado; carro pela estrada à beira-mar; Rafa busca o combo que o Dudu negociou (cenas 05–18) | Luana: "Eu acho o caminho lá de cima!" / Ambulante: "Meu parceiro em São Conrado ainda tem!" / Dudu: "Valeu, parceiro!" / Luana: "Caraca, tá lá! Mas tá fechando!" / Dudu: "Vai lá, Rafa, ela já separou o nosso!" | COPACABANA · 30:00 / ENQUANTO ISSO: FLORESTA DA TIJUCA / AVISTADO: SAGUI / PEDRA BONITA / 15:00 / COMBO GARANTIDO |
 | Missão | 51 | 67 | Volta pela orla até o Arpoador, subida a pé, sol encosta no mar, trio ocupa os lugares vazios e aplaude (cenas 19–23) | Rafa: "Partiu!" / Luana: "Ninguém derruba esse mate!" | 07:00 / 00:30 / 00:00 / COMBO ENTREGUE · PÔR DO SOL ✓ |
 | Fechamento | 67 | 75 | Minutos depois, orla acesa na hora azul; cartela do próximo episódio (cenas 24–25) | — | MINUTOS DEPOIS / Brasil... em outro nível! / PRÓXIMA REGIÃO: SÃO PAULO |
@@ -45,7 +45,7 @@ Luz: `hora_dourada` nas cenas 01 a 23 e `hora_azul` na 24. Todos os textos, cron
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | 0–3 | 3 | Pedra do Arpoador, sol baixo sobre o mar | Figurantes em silhueta começam a aplaudir; três lugares vazios na faixa central do quadro | Figurantes | plano_conjunto | 85mm · fixo | Ondas, murmúrio, primeiras palmas | "Rebobinar" (teleporte 1 de 2) |
 | 02 | 3–7,5 | 4,5 | Baía de Guanabara e Pão de Açúcar | Voo baixo a partir da enseada de Botafogo até a cabine fictícia cruzar o quadro | — | plano_aereo | 16mm · drone_avanco | Entrada da trilha; som do selo | Corte no tempo |
-| 03 | 7,5–10,5 | 3 | Praça Mauá, Museu do Amanhã ao fundo | Rafa ao lado do carro coral; Luana com o celular; Dudu sorri e aponta a praia no mapa | Rafa, Luana, Dudu | plano_conjunto | 24mm · travelling_lateral | Dudu: "Pôr do sol sem mate com biscoito? Não dá." | Corte |
+| 03 | 7,5–10,5 | 3 | Praça Mauá, Museu do Amanhã ao fundo | Rafa ao lado do carro coral; Luana com o celular; Dudu sorri e aponta a praia no mapa | Rafa, Luana, Dudu | plano_conjunto | 24mm · travelling_lateral | Rafa: "Pôr do sol sem mate com biscoito? Não dá." | Corte |
 | 04 | 10,5–13 | 2,5 | Tela do celular da Luana | Minimapa no celular com marcadores "COMBO" e "MIRANTE"; cronômetro 45:00 | Luana (só a mão) | detalhe | 85mm · fixo | Som de missão aceita | Corte |
 | 05 | 13–16 | 3 | Arcos da Lapa | Bonde amarelo fictício com a Luana a bordo; o carro passa por baixo (Rafa ao volante, Dudu no passageiro) | Luana, Rafa, Dudu | plano_conjunto | 24mm · inclinacao | Luana: "Eu acho o caminho lá de cima!"; sino de bonde | Corte |
 | 06 | 16–18 | 2 | Saída de túnel, rua para a orla de Copacabana | Ponto de vista do carro deixando o túnel no fluxo do trânsito | Rafa, Dudu (fora de quadro) | ponto_de_vista | 24mm · travelling_frente | Eco do túnel | Estouro de luz |

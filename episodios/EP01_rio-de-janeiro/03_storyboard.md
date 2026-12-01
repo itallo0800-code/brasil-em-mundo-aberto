@@ -1,6 +1,6 @@
 # Storyboard — EP01 Rio de Janeiro
 
-> **Status:** storyboard textual **v2** (D16, papéis alternados, aprovada em 2026-12-01), aguardando aprovação final de Jasiele Ferreira. A v1, aprovada em 2026-11-30, está em `_arquivo/03_storyboard_v1.md`. Base: `02_roteiro.md` v2. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
+> **Status:** storyboard textual **v2** (D16, papéis alternados, aprovada em 2026-12-01), **aprovado por Jasiele Ferreira em 2026-12-01** (cartão de decisão, após as correções da D16). A v1, aprovada em 2026-11-30, está em `_arquivo/03_storyboard_v1.md`. Base: `02_roteiro.md` v2. As fichas `cenas/CENA_nnn.json` são a próxima etapa (Skill `ficha-de-cena`). Nenhuma imagem ou vídeo foi gerado.
 
 ## Ficha
 - Episódio: EP01
@@ -71,7 +71,7 @@ Um movimento principal por plano, lento e contínuo (bíblia, seção 3). Horizo
 | Momento | Cenas | Trilha | Efeitos e ambiente | Falas |
 | --- | --- | --- | --- | --- |
 | Gancho | 001 | Pad suspenso, sem percussão; corta seco no "rebobinar" | Ondas, murmúrio, primeiras palmas; som de fita voltando | — |
-| Chegada | 002–004 | Entra o surdo no corte para a baía; tema principal no cavaquinho | Vento sobre a água; selo "nova região desbloqueada" e som de missão aceita (criados pelo estúdio) | Dudu (003) |
+| Chegada | 002–004 | Entra o surdo no corte para a baía; tema principal no cavaquinho | Vento sobre a água; selo "nova região desbloqueada" e som de missão aceita (criados pelo estúdio) | Rafa (003) |
 | Exploração, cidade | 005–007 | Groove completo de samba | Sino do bonde; eco do túnel; motor genérico | Luana (005) |
 | Obstáculo | 008 | Pausa da trilha por 1 tempo (respiro antes da virada) | Burburinho de praia, ondas | — |
 | Virada | 009 | Trilha volta com o cavaquinho | Som de mensagem enviada | Ambulante 1, Dudu |
@@ -83,7 +83,7 @@ Um movimento principal por plano, lento e contínuo (bíblia, seção 3). Horizo
 | Recompensa | 023 | Tema completo, tutti | Aplauso coletivo (biblioteca com licença comercial) | — |
 | Fechamento | 024 e cartela | Resolução do tema; acorde final | Cidade à noite, ondas | — |
 
-**Mixagem e entrega (proposta):** falas sempre acima da trilha, com legenda (até 2 linhas de 32 caracteres). Referência de volume de cerca de -14 LUFS integrado, valor comum para redes sociais (confirmar com as especificações de cada plataforma). Nenhum efeito extraído de jogos nem parecido com efeitos conhecidos de jogos. Vozes conforme o plano de testes (`rascunhos/testes_de_voz_v1.md`).
+**Mixagem e entrega (proposta):** falas sempre acima da trilha, com legenda (até 2 linhas de 32 caracteres). Referência de volume de cerca de -14 LUFS integrado, valor comum para redes sociais (confirmar com as especificações de cada plataforma). Nenhum efeito extraído de jogos nem parecido com efeitos conhecidos de jogos. Vozes conforme a decisão D14 (`docs/decisoes/D14_vozes_do_elenco.md`).
 
 ## Pendências técnicas e visuais
 | # | Pendência | Tipo | Bloqueia |

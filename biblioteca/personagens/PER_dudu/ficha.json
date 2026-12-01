@@ -10,7 +10,7 @@
     "resolve a logística da missão"
   ],
   "aparencia": {
-    "pele": "negra",
+    "pele": "negra (pele marrom-escura)",
     "cabelo": "curto",
     "rosto": "bigode fino",
     "corpo": "magro"
@@ -19,9 +19,9 @@
     "boné verde-escuro liso",
     "camiseta cinza-grafite",
     "bermuda azul",
-    "chinelo"
+    "tênis de lona cinza liso"
   ],
-  "descricao_fixa_prompt": "a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops",
+  "descricao_fixa_prompt": "a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers",
   "imagens_referencia": [],
   "restricoes": [
     "Não se parece com nenhuma pessoa real",

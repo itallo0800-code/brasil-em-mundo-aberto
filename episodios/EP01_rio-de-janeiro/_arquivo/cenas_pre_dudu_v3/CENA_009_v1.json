@@ -1,0 +1,46 @@
+{
+  "id": "CENA_009",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "exploracao",
+  "duracao_s": 3.0,
+  "locacao": {
+    "nome": "Areia de Copacabana, carrinho 1",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Carrinho 1"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_medio",
+    "lente_mm": 35,
+    "movimento": "fixo",
+    "notas": "Foco no Dudu; ambulante 1 desfocado em primeiro plano. Falas sem depender de sincronia labial. Transição de saída: Corte com som de mensagem."
+  },
+  "personagens": [
+    {
+      "id": "PER_dudu",
+      "acao": "no eixo central, digita mensagem num celular liso, em foco"
+    }
+  ],
+  "acao": "Escalonado em profundidade: o ambulante de perfil em primeiro plano, ao celular, sorrindo; o Dudu atrás, no eixo central, digitando no celular liso, sem marca. Profundidade de campo curta, praia ao fundo. Falas sem depender de sincronia labial.",
+  "texto_na_tela": "",
+  "audio": {
+    "trilha": "Trilha volta com o cavaquinho (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [],
+    "fala": "Ambulante (voz D14 04-ambulante-carioca): \"Meu parceiro em São Conrado ainda tem!\" / Dudu (voz D14 03-dudu-carioca): \"Valeu, parceiro!\""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de Copacabana, carrinho 1, Rio de Janeiro, Brazil — beach background in shallow depth of field, warm-lit sea, pastel eastern sky, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, on the central axis, typing a message on a plain unbranded smartphone, in focus, action: a fictional beach vendor man around 50, light skin with freckles, short grey hair, clean plain white uniform, in profile in the foreground, smiling on a plain phone call, soft out of focus; the young man behind him on the central axis in sharp focus, medium shot, 35mm lens, static camera, staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de Copacabana, carrinho 1, Rio de Janeiro, Brazil — beach background in shallow depth of field, warm-lit sea, pastel eastern sky, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, on the central axis, typing a message on a plain unbranded smartphone, in focus, action: a fictional beach vendor man around 50, light skin with freckles, short grey hair, clean plain white uniform, in profile in the foreground, smiling on a plain phone call, soft out of focus; the young man behind him on the central axis in sharp focus, medium shot, 35mm lens, static camera, staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, printed sandal straps",
+    "imagem_pt": "Tradução resumida (quadro inicial): Escalonado em profundidade: o ambulante de perfil em primeiro plano, ao celular, sorrindo; o Dudu atrás, no eixo central, digitando no celular liso, sem marca. Profundidade de campo curta, praia ao fundo. Falas sem depender de sincronia labial.",
+    "video_pt": "Tradução resumida: Escalonado em profundidade: o ambulante de perfil em primeiro plano, ao celular, sorrindo; o Dudu atrás, no eixo central, digitando no celular liso, sem marca. Profundidade de campo curta, praia ao fundo. Falas sem depender de sincronia labial. Movimento: fixo; duração 3 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}
