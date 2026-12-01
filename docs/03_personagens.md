@@ -8,7 +8,7 @@ As fichas completas ficam em `biblioteca/personagens/<id>/ficha.json` (validadas
 | --- | --- | --- | --- |
 | `PER_rafa` | Rafa | Piloto e guia | Confiante, conhece atalhos, dirige tudo que tem roda |
 | `PER_luana` | Luana | Exploradora | Curiosa, descobre os lugares escondidos de cada estado |
-| `PER_dudu` | Dudu | Alívio cômico | Esperto, sempre com fome, puxa conversa com todo mundo |
+| `PER_dudu` | Dudu | Negociador | Esperto, puxa conversa com todo mundo, resolve a logística da missão (v2, D16; a v1 está em `biblioteca/personagens/PER_dudu/_arquivo/`) |
 
 Os nomes Rafa, Luana e Dudu foram aprovados na decisão D10 (2026-11-30). Mudanças na aparência ou no figurino base passam por nova aprovação.
 

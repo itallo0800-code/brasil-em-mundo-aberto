@@ -1,7 +1,7 @@
-# Bíblia cinematográfica — v0.2
+# Bíblia cinematográfica — v0.3
 
-> **Status:** em vigor desde 2026-11-30, aprovada por Jasiele Ferreira (decisão D13). Mudanças só com aprovação, registradas em `docs/decisoes/`.
-> A v0.1 está guardada em `docs/_arquivo/02_biblia_cinematografica_v0.1.md`. A proposta com as marcas de mudança e o texto anterior está em `docs/02_biblia_cinematografica_v0.2_proposta.md`.
+> **Status:** v0.3 em vigor desde 2026-12-01 (decisão D16, aprovada por Jasiele Ferreira: regra de papéis alternados na seção 6). Mudanças só com aprovação, registradas em `docs/decisoes/`.
+> Versões anteriores em `docs/_arquivo/` (v0.1 e v0.2). A proposta da v0.2 com as marcas de mudança está em `docs/02_biblia_cinematografica_v0.2_proposta.md`.
 
 Esta bíblia é a referência para roteiro, storyboard, fichas de cena e prompts. Toda ficha de cena usa o vocabulário definido aqui.
 
@@ -87,6 +87,8 @@ Sempre luz realista e motivada (sol, poste, letreiro, janela). Iluminação glob
 - Direção do sol coerente dentro da mesma sequência.
 - Veículos são fictícios e mantêm cor e modelo ao longo do episódio. Veículos recorrentes têm ficha em `biblioteca/veiculos/` com descrição fixa em português e inglês, negativo próprio e regra de ocupantes; a descrição é copiada literalmente em todo prompt.
 - A ficha de cena lista todo personagem em quadro pelo id `PER_*`, inclusive quando aparece pequeno ou só pela mão, para que a descrição fixa entre no prompt.
+
+- **Papéis alternados (D16).** Nenhum personagem fica sempre com a mesma função de apoio (buscar comida, banco de trás, alívio cômico). Em cada episódio, o briefing registra quem dirige, quem negocia e quem resolve o clímax, e esses papéis giram entre Rafa, Luana e Dudu ao longo da série. O revisor de conformidade confere a distribuição antes da aprovação do roteiro.
 
 ### 6.1 Segurança e responsabilidade
 - Veículos sempre no fluxo do trânsito, sem ultrapassagem perigosa, com cinto visível e motorista com as mãos no volante e os olhos na estrada. A urgência vem da montagem, da trilha e do cronômetro, nunca da velocidade.

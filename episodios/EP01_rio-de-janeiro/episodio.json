@@ -7,7 +7,7 @@
   "status": "fichas_validas",
   "duracao_alvo_s": 75,
   "versao_identidade_visual": "0.1",
-  "versao_biblia_cinematografica": "0.2",
+  "versao_biblia_cinematografica": "0.3",
   "personagens": [
     "PER_rafa",
     "PER_luana",
@@ -75,6 +75,11 @@
     {
       "data": "2026-12-01",
       "evento": "avançou para fichas_validas",
+      "status": "fichas_validas"
+    },
+    {
+      "data": "2026-12-01",
+      "evento": "D15 aplicada; D16 aprovada e aplicada: roteiro v2, storyboard v2, fichas 016–019 e 021 v2, PER_dudu v2, bíblia v0.3. Roteiro e storyboard v2 aguardam aprovação final de Jasiele Ferreira.",
       "status": "fichas_validas"
     }
   ]
