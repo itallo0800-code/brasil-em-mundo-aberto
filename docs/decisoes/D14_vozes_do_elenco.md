@@ -11,6 +11,7 @@
 | Rafa | `episodios/EP01_rio-de-janeiro/rascunhos/vozes_escolhidas/05-rafa-carioca-toma-2.mp3` | voz calma, ritmo pausado |
 | Luana | `.../vozes_escolhidas/02-luana-carioca.mp3` | |
 | Dudu | `.../vozes_escolhidas/03-dudu-carioca.mp3` | |
+| Dudu (fala nova, cena 016) | `.../vozes_escolhidas/06-dudu-carioca-fala-nova.mp3` | "Vai lá, Rafa, ela já separou o nosso!" (D16), enviada por Jasiele em 2026-12-01 |
 | Ambulante | `.../vozes_escolhidas/04-ambulante-carioca.mp3` | personagem masculino; a voz fica como está (decisão de 2026-11-30) |
 
 As vozes abertas dos testes ficam como reserva.
@@ -25,3 +26,4 @@ As vozes abertas dos testes ficam como reserva.
    - **Recomendação:** marcar os vídeos como "contém vozes geradas por IA" na descrição e no rótulo de conteúdo sintético das plataformas, e guardar o nome do modelo e a data de cada geração. Até a confirmação acima, as vozes valem para produção interna e avaliação.
 2. **Marca:** a amostra do ambulante cita "biscoito Globo". Nas falas finais, a marca sai (aprovado por Jasiele em 2026-11-30); usar "biscoito de polvilho".
 3. Revisar com `revisor-conformidade` quando a origem for confirmada.
+4. **Falas que mudaram com a D16 (2026-12-01):** a fala da cena 003 ("Pôr do sol sem mate com biscoito? Não dá.") passou para o Rafa e precisa ser gerada na voz dele (05, toma 2). A fala do Dudu na cena 016 já chegou (06). O "Partiu!" do Rafa na cena 019 sai do áudio existente, na edição.

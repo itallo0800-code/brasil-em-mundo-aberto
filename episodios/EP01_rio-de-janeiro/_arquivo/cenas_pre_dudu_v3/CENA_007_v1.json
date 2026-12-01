@@ -1,0 +1,50 @@
+{
+  "id": "CENA_007",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "exploracao",
+  "duracao_s": 3.5,
+  "locacao": {
+    "nome": "Calçadão de Copacabana",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Calçadão de Copacabana"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_aereo",
+    "lente_mm": 16,
+    "movimento": "drone_subida",
+    "notas": "Zenital o tempo todo; carro no terço central, fora dos 400 px de baixo. Referência R11 com licença a confirmar: não usar como entrada do gerador até confirmar. Transição de saída: Corte. Referência do briefing: R11 (padrão; licença a confirmar)."
+  },
+  "personagens": [
+    {
+      "id": "PER_rafa",
+      "acao": "pequeno, dirigindo o carro na avenida"
+    },
+    {
+      "id": "PER_dudu",
+      "acao": "pequeno, no banco do passageiro"
+    }
+  ],
+  "acao": "Zenital o tempo todo: começa rente às ondas de pedra portuguesa preta e branca, paralelas ao mar, e sobe até a curva da praia aparecer como num mapa. Calçadão e areia na sombra dos prédios, mar dourado com reflexos. O carro coral passa pequeno na avenida (Rafa e Dudu a bordo). Guarda-sóis lisos.",
+  "texto_na_tela": "COPACABANA · 30:00",
+  "audio": {
+    "trilha": "Groove completo de samba (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Calçadão de Copacabana, Rio de Janeiro, Brazil — Copacabana promenade with black and white Portuguese stone wave pattern running parallel to the sea, curved beach along the long axis of the frame, row of buildings, recognizable Brazilian architecture, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, tiny in frame, driving the convertible on the avenue, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, tiny in frame, in the passenger seat, action: straight-down overhead view close above the black and white stone wave pattern, promenade in the shade of the buildings, straight-down overhead aerial shot, 16mm lens, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Calçadão de Copacabana, Rio de Janeiro, Brazil — Copacabana promenade with black and white Portuguese stone wave pattern running parallel to the sea, curved beach along the long axis of the frame, row of buildings, recognizable Brazilian architecture, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, tiny in frame, driving the convertible on the avenue, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, tiny in frame, in the passenger seat, action: camera pointing straight down throughout, pure vertical ascent from the stone wave pattern until the curve of the beach reads like a map, promenade and sand in the shade of the buildings, sunlit wave crests, plain beach umbrellas, a small original coral red open-top convertible with cream seats, flat-sided wedge shape, clean unmarked bodywork passes on the avenue in the central third, straight-down overhead aerial shot, 16mm lens, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3.5 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car, hotel names, signage, lettering on buildings",
+    "imagem_pt": "Tradução resumida (quadro inicial): Zenital o tempo todo: começa rente às ondas de pedra portuguesa preta e branca, paralelas ao mar, e sobe até a curva da praia aparecer como num mapa. Calçadão e areia na sombra dos prédios, mar dourado com reflexos. O carro coral passa pequeno na avenida (Rafa e Dudu a bordo). Guarda-sóis lisos.",
+    "video_pt": "Tradução resumida: Zenital o tempo todo: começa rente às ondas de pedra portuguesa preta e branca, paralelas ao mar, e sobe até a curva da praia aparecer como num mapa. Calçadão e areia na sombra dos prédios, mar dourado com reflexos. O carro coral passa pequeno na avenida (Rafa e Dudu a bordo). Guarda-sóis lisos. Movimento: drone_subida; duração 3.5 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "CENA_015",
+  "episodio": "EP01",
+  "versao": 1,
+  "status": "rascunho",
+  "bloco": "exploracao",
+  "duracao_s": 3,
+  "locacao": {
+    "nome": "Estrada à beira-mar (Av. Niemeyer)",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Estrada à beira-mar (Av. Niemeyer), sentido oeste"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_aereo",
+    "lente_mm": 24,
+    "movimento": "acompanhamento_veiculo",
+    "notas": "Drone sobre o mar olhando para norte; carro indo para a esquerda da tela. Transição de saída: Corte."
+  },
+  "personagens": [
+    {
+      "id": "PER_rafa",
+      "acao": "dirige com as duas mãos no volante, de cinto"
+    },
+    {
+      "id": "PER_dudu",
+      "acao": "no banco do passageiro, de cinto"
+    }
+  ],
+  "acao": "Drone acompanha o carro coral de lado, na estrada entre o paredão de rocha e o mar, em fluxo de trânsito normal, contra o sol (brilho no para-brisa). Rafa ao volante, Dudu no passageiro. Estrada aberta e limpa. Só o cronômetro na faixa de rótulo.",
+  "texto_na_tela": "15:00",
+  "audio": {
+    "trilha": "Groove acelerado por camadas, não por andamento (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "Motor genérico, trilha acelera",
+      "cronômetro 15:00"
+    ],
+    "fala": ""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Estrada à beira-mar (Av. Niemeyer), Rio de Janeiro, Brazil — coastal road carved diagonally across the frame between a tall rock wall and the sea, open clean road, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, driving with both hands on the wheel, seat belt on, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, in the passenger seat, seat belt on, action: the coral convertible on the road in normal traffic flow heading toward screen left, rock wall as a vertical background, sun ahead and to the left rimming the car, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, aerial tracking shot, 24mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Estrada à beira-mar (Av. Niemeyer), Rio de Janeiro, Brazil — coastal road carved diagonally across the frame between a tall rock wall and the sea, open clean road, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, driving with both hands on the wheel, seat belt on, a fictional Black Brazilian man around 25, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, flip-flops, in the passenger seat, seat belt on, action: aerial tracking from over the sea looking north, following the coral convertible heading toward screen left in normal traffic flow, rock wall as a vertical background, sun ahead and to the left rimming the car with a glint on the windshield, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, aerial tracking shot, 24mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car",
+    "imagem_pt": "Tradução resumida (quadro inicial): Drone acompanha o carro coral de lado, na estrada entre o paredão de rocha e o mar, em fluxo de trânsito normal, contra o sol (brilho no para-brisa). Rafa ao volante, Dudu no passageiro. Estrada aberta e limpa. Só o cronômetro na faixa de rótulo.",
+    "video_pt": "Tradução resumida: Drone acompanha o carro coral de lado, na estrada entre o paredão de rocha e o mar, em fluxo de trânsito normal, contra o sol (brilho no para-brisa). Rafa ao volante, Dudu no passageiro. Estrada aberta e limpa. Só o cronômetro na faixa de rótulo. Movimento: acompanhamento_veiculo; duração 3 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

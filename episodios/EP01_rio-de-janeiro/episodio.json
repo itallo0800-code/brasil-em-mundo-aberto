@@ -81,6 +81,11 @@
       "data": "2026-12-01",
       "evento": "D15 aplicada; D16 aprovada e aplicada: roteiro v2, storyboard v2, fichas 016–019 e 021 v2, PER_dudu v2, bíblia v0.3. Roteiro e storyboard v2 aguardam aprovação final de Jasiele Ferreira.",
       "status": "fichas_validas"
+    },
+    {
+      "data": "2026-12-01",
+      "evento": "Pendências da D16 corrigidas a pedido de Jasiele Ferreira: fala da cena 003 passou para o Rafa, PER_dudu v3 (tom de pele no lugar de rótulo racial, tênis no lugar de chinelo), Rafa 'adora dirigir', fala nova do Dudu (áudio 06). Fichas 003, 005, 007, 008, 009, 015, 016, 019, 020, 021, 023, 024 com versão subida. Roteiro e storyboard v2 aguardam aprovação final.",
+      "status": "fichas_validas"
     }
   ]
 }
