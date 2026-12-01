@@ -1,0 +1,8 @@
+EP01 · CENA_008 · VIDEO · 9:16 (1080x1920)
+Duração: 3 s
+
+PROMPT:
+cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de Copacabana, carrinho 1, Rio de Janeiro, Brazil — Copacabana sand in open shade, warm-lit sea and warm-lit pale blue eastern sky behind, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, disappointed but friendly, talking with the vendor, standing behind on the central axis, action: a fictional beach vendor man around 50, light skin with freckles, short grey hair, clean plain white uniform, in profile in the foreground beside a white beach vendor cart with a green and white striped umbrella and plain metal jugs, holding a plain blank cardboard piece, the young man behind him on the central axis, medium shot, 35mm lens, static camera, staging in depth, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3 seconds
+
+PROMPT NEGATIVO:
+text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders

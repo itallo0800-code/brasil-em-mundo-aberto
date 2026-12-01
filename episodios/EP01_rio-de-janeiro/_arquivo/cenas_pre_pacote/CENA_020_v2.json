@@ -1,0 +1,54 @@
+{
+  "id": "CENA_020",
+  "episodio": "EP01",
+  "versao": 2,
+  "status": "rascunho",
+  "bloco": "missao",
+  "duracao_s": 2.5,
+  "locacao": {
+    "nome": "Dentro do carro, orla de Ipanema",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Dentro do carro"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_conjunto",
+    "lente_mm": 24,
+    "movimento": "camera_na_mao_suave",
+    "notas": "Rafa e Luana podem ficar parciais nas bordas em 24 mm; Dudu num dos dois bancos de trás (o carro é 2+2), inclinado para o centro. Transição de saída: Corte."
+  },
+  "personagens": [
+    {
+      "id": "PER_rafa",
+      "acao": "na frente, as duas mãos no volante, olhos na estrada, de cinto"
+    },
+    {
+      "id": "PER_luana",
+      "acao": "na frente, segurando o saquinho liso de biscoito, de cinto; binóculo no pescoço, óculos na cabeça"
+    },
+    {
+      "id": "PER_dudu",
+      "acao": "num dos bancos de trás, inclinado para o centro do quadro, equilibrando o copo de mate, de cinto"
+    }
+  ],
+  "acao": "Câmera no painel olhando para trás: Rafa e Luana na frente, parciais nas bordas; Dudu num dos bancos de trás, inclinado para o centro do quadro, todos de cinto. Rafa com as duas mãos no volante, olhando a estrada; Luana segura o saquinho liso de biscoito; Dudu equilibra o copo de mate. Os três riem. Sol atrás do trio, contraluz dourada.",
+  "texto_na_tela": "",
+  "audio": {
+    "trilha": "Ponto mais intenso: tutti de percussão (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [],
+    "fala": "Luana (voz D14 02-luana-carioca): \"Ninguém derruba esse mate!\""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Dentro do carro, orla de Ipanema, Rio de Janeiro, Brazil — inside the car on the beachfront avenue, sun behind the trio, golden backlight, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, in the driver seat, both hands on the wheel, eyes on the road, seat belt on, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, in the front passenger seat holding a plain unprinted biscuit bag, seat belt on, binoculars hanging from her neck, round sunglasses pushed up on her head, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, in one rear seat leaning toward the center of the frame, balancing a plain cup of iced mate, seat belt on, action: the three friends laughing, front two partly at the frame edges, the one in the back near the central axis, interior of an original coral red open-top 2+2 convertible: two front and two rear cream seats, three-point graphite seat belts, flat graphite dashboard, two-spoke graphite steering wheel, clean unmarked surfaces, full group shot, 24mm lens, golden hour, warm orange and amber light, long soft shadows, clear sky, warm backlight, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Dentro do carro, orla de Ipanema, Rio de Janeiro, Brazil — inside the car on the beachfront avenue, sun behind the trio, golden backlight, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, in the driver seat, both hands on the wheel, eyes on the road, seat belt on, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, in the front passenger seat holding a plain unprinted biscuit bag, seat belt on, binoculars hanging from her neck, round sunglasses pushed up on her head, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, in one rear seat leaning toward the center of the frame, balancing a plain cup of iced mate, seat belt on, action: dashboard-mounted camera looking back with a slight organic sway, the three friends laughing, interior of an original coral red open-top 2+2 convertible: two front and two rear cream seats, three-point graphite seat belts, flat graphite dashboard, two-spoke graphite steering wheel, clean unmarked surfaces, full group shot, 24mm lens, golden hour, warm orange and amber light, long soft shadows, clear sky, warm backlight, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 2.5 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car",
+    "imagem_pt": "Tradução resumida (quadro inicial): Câmera no painel olhando para trás: Rafa e Luana na frente, parciais nas bordas; Dudu num dos bancos de trás, inclinado para o centro do quadro, todos de cinto. Rafa com as duas mãos no volante, olhando a estrada; Luana segura o saquinho liso de biscoito; Dudu equilibra o copo de mate. Os três riem. Sol atrás do trio, contraluz dourada.",
+    "video_pt": "Tradução resumida: Câmera no painel olhando para trás: Rafa e Luana na frente, parciais nas bordas; Dudu num dos bancos de trás, inclinado para o centro do quadro, todos de cinto. Rafa com as duas mãos no volante, olhando a estrada; Luana segura o saquinho liso de biscoito; Dudu equilibra o copo de mate. Os três riem. Sol atrás do trio, contraluz dourada. Movimento: camera_na_mao_suave; duração 2.5 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

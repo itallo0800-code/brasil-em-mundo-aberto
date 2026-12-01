@@ -1,0 +1,56 @@
+{
+  "id": "CENA_019",
+  "episodio": "EP01",
+  "versao": 3,
+  "status": "rascunho",
+  "bloco": "missao",
+  "duracao_s": 3,
+  "locacao": {
+    "nome": "Orla do Leblon e Ipanema",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Orla do Leblon e Ipanema, sentido leste"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_aereo",
+    "lente_mm": 24,
+    "movimento": "acompanhamento_veiculo",
+    "notas": "Dois Irmãos (cerca de 270°) e o sol (cerca de 246°) não cabem juntos no terço central em 24 mm: um de cada lado. Transição de saída: Corte."
+  },
+  "personagens": [
+    {
+      "id": "PER_rafa",
+      "acao": "ao volante, de cinto"
+    },
+    {
+      "id": "PER_luana",
+      "acao": "no banco do passageiro, de cinto, segurando o saquinho liso de biscoito; binóculo no pescoço, óculos na cabeça"
+    },
+    {
+      "id": "PER_dudu",
+      "acao": "num dos bancos de trás, de cinto, segurando o copo de mate"
+    }
+  ],
+  "acao": "Drone à frente do carro, olhando para oeste e recuando na mesma velocidade: o carro coral vem em direção à câmera no trânsito da orla, com o Dois Irmãos de um lado e o sol baixo na borda oposta. Rafa ao volante; Luana no passageiro com o saquinho de biscoito; Dudu num dos bancos de trás com o copo de mate; os três de cinto.",
+  "texto_na_tela": "07:00",
+  "audio": {
+    "trilha": "Ponto mais intenso: tutti de percussão (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [
+      "cronômetro 07:00"
+    ],
+    "fala": "Rafa (voz D14 05-rafa-carioca-toma-2): \"Partiu!\""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Orla do Leblon e Ipanema, Rio de Janeiro, Brazil — Leblon and Ipanema beachfront avenue, the twin Dois Irmãos peaks on one side of the frame, recognizable Brazilian architecture, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, at the wheel, seat belt on, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, in the passenger seat, seat belt on, holding a plain unprinted biscuit bag, binoculars hanging from her neck, round sunglasses pushed up on her head, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, in one rear seat, seat belt on, holding a plain cup of iced mate, action: the coral convertible coming toward the camera in ordinary beachfront traffic, headlight strip faintly on, low sun at the opposite edge of the frame with soft flare, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, aerial leading shot, 24mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, backlight, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Orla do Leblon e Ipanema, Rio de Janeiro, Brazil — Leblon and Ipanema beachfront avenue, the twin Dois Irmãos peaks on one side of the frame, recognizable Brazilian architecture, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, at the wheel, seat belt on, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, in the passenger seat, seat belt on, holding a plain unprinted biscuit bag, binoculars hanging from her neck, round sunglasses pushed up on her head, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, in one rear seat, seat belt on, holding a plain cup of iced mate, action: aerial leading shot, drone flying backward ahead of the car at the same speed looking west, the coral convertible comes toward the camera in ordinary beachfront traffic, Dois Irmãos on one side and the low sun at the opposite edge with soft flare, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, aerial leading shot, 24mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, backlight, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car, hotel names, signage, lettering on buildings",
+    "imagem_pt": "Tradução resumida (quadro inicial): Drone à frente do carro, olhando para oeste e recuando na mesma velocidade: o carro coral vem em direção à câmera no trânsito da orla, com o Dois Irmãos de um lado e o sol baixo na borda oposta. Rafa ao volante; Luana no passageiro com o saquinho de biscoito; Dudu num dos bancos de trás com o copo de mate; os três de cinto.",
+    "video_pt": "Tradução resumida: Drone à frente do carro, olhando para oeste e recuando na mesma velocidade: o carro coral vem em direção à câmera no trânsito da orla, com o Dois Irmãos de um lado e o sol baixo na borda oposta. Rafa ao volante; Luana no passageiro com o saquinho de biscoito; Dudu num dos bancos de trás com o copo de mate; os três de cinto. Movimento: acompanhamento_veiculo; duração 3 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

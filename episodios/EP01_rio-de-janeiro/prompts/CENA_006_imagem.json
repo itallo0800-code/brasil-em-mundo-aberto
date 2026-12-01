@@ -1,0 +1,13 @@
+{
+  "episodio": "EP01",
+  "cena": "CENA_006",
+  "tipo": "imagem",
+  "prompt": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Saída de túnel para Copacabana, Rio de Janeiro, Brazil — exit of a city tunnel onto a street in open shade leading to Copacabana, sunlit building facades and bright sea at the end of the street, pink-blue sky ahead, recognizable Brazilian architecture, action: driver point of view leaving the tunnel in ordinary city traffic, the driver's two hands on a two-spoke graphite steering wheel at the bottom edge, coral red hood and flat graphite dashboard of an original convertible along the bottom edge, clean unmarked surfaces, bright burst of light from the sunlit facades and sea, driver point of view shot, 24mm lens, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+  "prompt_negativo": "text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car",
+  "proporcao": "9:16",
+  "largura_px": 1080,
+  "altura_px": 1920,
+  "duracao_s": null,
+  "referencias": [],
+  "extras": {}
+}

@@ -1,0 +1,7 @@
+EP01 · CENA_004 · IMAGEM · 9:16 (1080x1920)
+
+PROMPT:
+cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, Rio de Janeiro, Brazil — blurred waterfront plaza in warm tones in the background, action: only a light brown-skinned woman's hand and wrist with the edge of a forest green sleeve, holding a plain unbranded smartphone in the center of the frame, screen facing the camera, matte blank screen, shallow depth of field, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920
+
+PROMPT NEGATIVO:
+text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders

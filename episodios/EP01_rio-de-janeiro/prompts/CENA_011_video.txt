@@ -1,0 +1,8 @@
+EP01 · CENA_011 · VIDEO · 9:16 (1080x1920)
+Duração: 1.5 s
+
+PROMPT:
+cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Atlantic Forest, Rio de Janeiro, Brazil — green forest background with soft bokeh, action: a wild marmoset on a bare branch looking at the camera, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, soft dappled light, vertical 9:16 composition, 1080x1920, duration 1.5 seconds
+
+PROMPT NEGATIVO:
+text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders

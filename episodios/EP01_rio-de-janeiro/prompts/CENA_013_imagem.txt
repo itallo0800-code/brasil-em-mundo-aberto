@@ -1,0 +1,7 @@
+EP01 · CENA_013 · IMAGEM · 9:16 (1080x1920)
+
+PROMPT:
+cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Encosta da Pedra Bonita sobre São Conrado, Rio de Janeiro, Brazil — tall forested rock wall of the Pedra Bonita slope above São Conrado, the beach and a tiny plain yellow vendor umbrella far below in the background, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, tiny in frame at the summit lookout at the end of the rise, action: camera at the base of the forested slope with São Conrado beach and a tiny plain yellow umbrella on the sand far below in the background, aerial shot, 16mm lens, level horizon, golden hour, slope in shade, summit lookout still in direct golden light from the west, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920
+
+PROMPT NEGATIVO:
+text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, launch ramp, wooden ramp, kites

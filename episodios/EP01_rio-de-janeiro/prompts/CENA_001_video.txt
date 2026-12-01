@@ -1,0 +1,8 @@
+EP01 · CENA_001 · VIDEO · 9:16 (1080x1920)
+Duração: 3 s
+
+PROMPT:
+cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Pedra do Arpoador, Rio de Janeiro, Brazil — Arpoador rock at the tip of Ipanema beach, dark rounded granite rock above the open sea, open sea horizon only, action: dressed beachgoers in silhouette sitting on the rock begin to applaud, three empty spots on the rock in the middle third of the frame leaving the lower fifth of the frame as empty dark rock, dark rock as a base at the bottom, sharp low sun disc just touching the sea line in the central third, orange and amber sky, light sea haze, level horizon in the middle third, full group shot, telephoto 85mm lens, fixed camera facing west, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, 1080x1920, duration 3 seconds
+
+PROMPT NEGATIVO:
+text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders
