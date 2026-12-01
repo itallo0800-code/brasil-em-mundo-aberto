@@ -1,0 +1,13 @@
+{
+  "episodio": "EP01",
+  "cena": "CENA_018",
+  "tipo": "imagem",
+  "prompt": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Areia de São Conrado, carrinho 2, Rio de Janeiro, Brazil — warm blurred beach background, action: a plain plastic cup of iced mate tea with droplets and a plain unprinted biscuit bag passing from a medium brown-skinned woman's hands to a tan brown-skinned man's hands, black tank top strap at the frame edge, golden glow from the sky reflected in the drink, extreme close-up detail, 85mm lens, static camera, golden hour, open shade from the buildings and hills, warm bounced light, sky and sea still lit, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+  "prompt_negativo": "text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
+  "proporcao": "9:16",
+  "largura_px": 1080,
+  "altura_px": 1920,
+  "duracao_s": null,
+  "referencias": [],
+  "extras": {}
+}

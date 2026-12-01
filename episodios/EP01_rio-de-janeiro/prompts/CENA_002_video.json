@@ -1,0 +1,13 @@
+{
+  "episodio": "EP01",
+  "cena": "CENA_002",
+  "tipo": "video",
+  "prompt": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Baía de Guanabara e Pão de Açúcar, Rio de Janeiro, Brazil — Guanabara Bay seen from Botafogo cove, Sugarloaf Mountain ahead: rounded pinkish-grey granite-gneiss dome with a bare rounded summit, low white buildings along the shore, recognizable Brazilian architecture, action: drone flying low over the water heading east-southeast with the sun behind the camera, the rock face lit warm, the dome grows until it fills the vertical frame; a thin cable line crosses diagonally and an original fictional cable car cabin enters from the right: compact rectangular cabin with rounded corners, matte coral-and-white body, wide tinted windows, plain unmarked; sea haze separating the planes, low aerial shot, 16mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, vertical 9:16 composition, 1080x1920, duration 4.5 seconds",
+  "prompt_negativo": "text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, yellow-framed spherical cable car",
+  "proporcao": "9:16",
+  "largura_px": 1080,
+  "altura_px": 1920,
+  "duracao_s": 4.5,
+  "referencias": [],
+  "extras": {}
+}

@@ -101,6 +101,11 @@
       "data": "2026-12-01",
       "evento": "Jasiele Ferreira aprovou o roteiro v2 e o storyboard v2 (cartão de decisão). Pacote de geração continua sem autorização.",
       "status": "fichas_validas"
+    },
+    {
+      "data": "2026-12-01",
+      "evento": "Pacote de geração montado com o adaptador manual (48 prompts, custo zero), autorizado por Jasiele Ferreira ('pode começar'). Ajustes das revisões de conformidade e continuidade nas fichas 001, 003, 004, 006, 008, 012–016, 019–021, 023, 024. Nada foi gerado. Aguarda aprovação para pronto_para_geracao.",
+      "status": "fichas_validas"
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "id": "CENA_003",
+  "episodio": "EP01",
+  "versao": 2,
+  "status": "rascunho",
+  "bloco": "chegada",
+  "duracao_s": 3.0,
+  "locacao": {
+    "nome": "Praça Mauá",
+    "cidade": "Rio de Janeiro",
+    "descricao": "Praça Mauá, Museu do Amanhã ao fundo"
+  },
+  "luz": {
+    "horario": "hora_dourada",
+    "clima": "ceu_limpo",
+    "notas": "Pôr do sol de 30/11 com azimute estimado em cerca de 246° (confirmar na pendência T9)."
+  },
+  "camera": {
+    "enquadramento": "plano_conjunto",
+    "lente_mm": 24,
+    "movimento": "travelling_lateral",
+    "notas": "Câmera olhando para norte-nordeste para manter a luz lateral do oeste; museu em diagonal ao fundo para caber no 9:16. Política de imagem do museu a confirmar antes de monetizar. Transição de saída: Corte."
+  },
+  "personagens": [
+    {
+      "id": "PER_rafa",
+      "acao": "encostado no carro coral, de braços cruzados e sorrindo"
+    },
+    {
+      "id": "PER_luana",
+      "acao": "segura um celular liso, sem marca"
+    },
+    {
+      "id": "PER_dudu",
+      "acao": "sorri e aponta para a praia na tela do celular da Luana"
+    }
+  ],
+  "acao": "Travelling lateral revela o trio ao lado do conversível coral; ao fundo, a estrutura branca e alongada do museu com espelho d'água. Rafa encostado no carro; Luana segura um celular liso, sem marca; Dudu sorri e aponta para a praia na tela. Luz quente lateral vinda do oeste.",
+  "texto_na_tela": "45 MIN ANTES",
+  "audio": {
+    "trilha": "Entra o surdo no corte; tema principal no cavaquinho (samba contemporâneo instrumental original, 100–110 BPM)",
+    "efeitos": [],
+    "fala": "Rafa (voz D14 05-rafa-carioca-toma-2): \"Pôr do sol sem mate com biscoito? Não dá.\""
+  },
+  "prompts": {
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, Rio de Janeiro, Brazil — Praça Mauá waterfront plaza, a long white contemporary museum structure seen diagonally in the background with a reflecting pool, recognizable Brazilian architecture, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, leaning against the parked coral convertible, arms crossed, smiling, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, holding a plain unbranded smartphone, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, smiling and pointing at a beach on her phone screen, action: the three friends gathered beside the parked convertible, staggered in depth with one of them on the central axis, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, full group shot, 24mm lens, camera facing north-northeast, golden hour, warm orange and amber light, long soft shadows, clear sky, warm side light from the left (west), natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, Rio de Janeiro, Brazil — Praça Mauá waterfront plaza, a long white contemporary museum structure seen diagonally in the background with a reflecting pool, recognizable Brazilian architecture, a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, leaning against the parked coral convertible, arms crossed, smiling, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, holding a plain unbranded smartphone, a fictional Brazilian man around 25, dark brown skin, slim build, short hair, thin mustache, plain dark green cap, graphite grey t-shirt, blue shorts, plain grey canvas sneakers, smiling and pointing at a beach on her phone screen, action: lateral tracking from left to right reveals the three friends beside the parked convertible, staggered in depth, original fictional open-top 2+2 convertible, flat-sided gentle wedge body rising toward the rear, single straight beltline, fenders integrated into the body with simple wheel cutouts, medium flat hood, low steeply raked windshield with thin graphite frame, smooth closed one-piece front panel, thin full-width horizontal headlight strip, thin full-width dark red tail light strip, thin matte graphite lower side band, solid coral red semi-gloss paint (#DA4B35), cream seats, graphite dashboard and two-spoke steering wheel, plain matte silver disc wheels, black tires with plain sidewalls, clean unmarked bodywork, blank license plate, full group shot, 24mm lens, camera facing north-northeast, golden hour, warm orange and amber light, long soft shadows, clear sky, warm side light from the left (west), natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 3 seconds",
+    "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders, real car model, classic car replica, car brand logo, emblem, badge, radiator grille, recognizable car design, vintage sports car, retro compact car, round headlights, separate rounded fenders, bubble-shaped body, chrome trim, spoked wheels, racing stripes, stickers, text on car",
+    "imagem_pt": "Tradução resumida (quadro inicial): Travelling lateral revela o trio ao lado do conversível coral; ao fundo, a estrutura branca e alongada do museu com espelho d'água. Rafa encostado no carro; Luana segura um celular liso, sem marca; Dudu sorri e aponta para a praia na tela. Luz quente lateral vinda do oeste.",
+    "video_pt": "Tradução resumida: Travelling lateral revela o trio ao lado do conversível coral; ao fundo, a estrutura branca e alongada do museu com espelho d'água. Rafa encostado no carro; Luana segura um celular liso, sem marca; Dudu sorri e aponta para a praia na tela. Luz quente lateral vinda do oeste. Movimento: travelling_lateral; duração 3 s."
+  },
+  "referencias": [],
+  "aprovacoes": []
+}

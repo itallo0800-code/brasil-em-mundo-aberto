@@ -1,12 +1,12 @@
 {
   "id": "CENA_004",
   "episodio": "EP01",
-  "versao": 1,
+  "versao": 2,
   "status": "rascunho",
   "bloco": "chegada",
   "duracao_s": 2.5,
   "locacao": {
-    "nome": "Praça Mauá, tela do celular da Luana",
+    "nome": "Praça Mauá",
     "cidade": "Rio de Janeiro",
     "descricao": "Tela do celular da Luana"
   },
@@ -37,8 +37,8 @@
     "fala": ""
   },
   "prompts": {
-    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, tela do celular da Luana, Rio de Janeiro, Brazil — blurred waterfront plaza in warm tones in the background, action: only a light brown-skinned woman's hand and wrist with the edge of a forest green sleeve, holding a plain unbranded smartphone in the center of the frame, screen facing the camera, matte blank screen, shallow depth of field, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
-    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, tela do celular da Luana, Rio de Janeiro, Brazil — blurred waterfront plaza in warm tones in the background, action: only a light brown-skinned woman's hand and wrist with the edge of a forest green sleeve, holding a plain unbranded smartphone in the center of the frame, screen facing the camera, matte blank screen, shallow depth of field, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 2.5 seconds",
+    "imagem": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, Rio de Janeiro, Brazil — blurred waterfront plaza in warm tones in the background, action: only a light brown-skinned woman's hand and wrist with the edge of a forest green sleeve, holding a plain unbranded smartphone in the center of the frame, screen facing the camera, matte blank screen, shallow depth of field, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+    "video": "cinematic shot from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Praça Mauá, Rio de Janeiro, Brazil — blurred waterfront plaza in warm tones in the background, action: only a light brown-skinned woman's hand and wrist with the edge of a forest green sleeve, holding a plain unbranded smartphone in the center of the frame, screen facing the camera, matte blank screen, shallow depth of field, extreme close-up detail, 85mm lens, static camera, golden hour, warm orange and amber light, long soft shadows, clear sky, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920, duration 2.5 seconds",
     "negativo": "statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
     "imagem_pt": "Tradução resumida (quadro inicial): Só a mão da Luana segurando o celular liso, sem marca, no centro do quadro. A tela sai limpa do plano gerado; minimapa, marcadores e cronômetro entram na edição, dentro da tela do celular. Fundo desfocado da praça em tons quentes.",
     "video_pt": "Tradução resumida: Só a mão da Luana segurando o celular liso, sem marca, no centro do quadro. A tela sai limpa do plano gerado; minimapa, marcadores e cronômetro entram na edição, dentro da tela do celular. Fundo desfocado da praça em tons quentes. Movimento: fixo; duração 2.5 s."

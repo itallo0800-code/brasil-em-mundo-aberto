@@ -1,0 +1,13 @@
+{
+  "episodio": "EP01",
+  "cena": "CENA_010",
+  "tipo": "imagem",
+  "prompt": "cinematic still from a next-generation open-world video game, photorealistic 3D environment, realistic global illumination, volumetric light, rich saturated colors with natural skin tones, deep cinematic contrast, high detail, subtle depth of field, location: Atlantic Forest, Rio de Janeiro, Brazil — dense Atlantic Forest canopy, canopy and sky only on the horizon, a fictional Brazilian woman around 27, light brown skin, long wavy dark brown hair, wide smile, sporty build, forest green t-shirt, yellow windbreaker tied at the waist, denim shorts, plain white sneakers, round sunglasses, tiny in frame, standing in a clearing on the trail, action: low sun rays between the treetops, light humidity visible against the light, a tiny hiker in a clearing in the central third, aerial shot, 16mm lens, level horizon, golden hour, warm orange and amber light, long soft shadows, clear sky, backlight from the west, natural, realistic expression and proportions, vertical 9:16 composition, 1080x1920",
+  "prompt_negativo": "text, watermark, logo, brand names, real car brands, video game UI from existing games, HUD copied from existing games, celebrity likeness, distorted faces, extra fingers, deformed hands, blurry, low resolution, oversaturated skin, weapons in focus, gore, nudity, statue on Corcovado, statue on top of Sugarloaf, hang gliders, paragliders",
+  "proporcao": "9:16",
+  "largura_px": 1080,
+  "altura_px": 1920,
+  "duracao_s": null,
+  "referencias": [],
+  "extras": {}
+}
