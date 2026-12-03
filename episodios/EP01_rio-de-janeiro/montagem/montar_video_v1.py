@@ -186,12 +186,12 @@ def placa_acabou(img):
 # ---------- roteiro de edicao por cena ----------
 FALAS = {
     3: [(0.3, 3.0, "Rafa", "Pôr do sol sem mate com biscoito? Não dá.")],
-    5: [(0.4, 3.0, "Luana", "Eu acho o caminho lá de cima!")],
+    5: [(0.4, 2.6, "Luana", "Eu acho o caminho lá de cima!")],
     9: [(0.1, 1.9, "Ambulante", "Meu parceiro em São Conrado ainda tem!"), (1.9, 3.0, "Dudu", "Valeu, parceiro!")],
     14: [(0.2, 2.5, "Luana", "Caraca, tá lá! Mas tá fechando!")],
     16: [(0.3, 3.0, "Dudu", "Vai lá, Rafa, ela já separou o nosso!")],
-    19: [(0.5, 2.6, "Rafa", "Partiu!")],
-    20: [(0.2, 2.5, "Luana", "Ninguém derruba esse mate!")],
+    19: [(0.5, 1.6, "Rafa", "Partiu!")],
+    20: [(0.2, 2.4, "Luana", "Ninguém derruba esse mate!")],
 }
 
 def ui(n, t, dur):
