@@ -29,3 +29,31 @@
 13 MAHcfhbBKsM
 14 MAHcfle-mMc
 17 MAHcfmsrUkQ
+
+# Quadros corrigidos (sem logotipo nas meias/tênis), enviados ao Canva em 2026-12-03
+03 MAHcppwcZLE
+16 MAHcpigfHCw
+21 MAHcpm8cR_Q
+23 MAHcplButKA
+
+# Vídeo de teste (Canva create-video, seedance 720p, 5 s), 2026-12-03, partiu do quadro antigo com logotipo
+cena03_teste VAHcplzswY8
+Vídeo teste CENA_003, modelo alternativo do Canva (768p, 5 s, sem áudio), 2026-12-03: VAHcp_g0s0k
+
+# Clipes de vídeo do modelo alternativo do Canva (create-video, h3max, 768p, sem áudio), 2026-12-03
+# Arquivos: /mnt/project-files/ep01_rio/video_v3/clipes_canva/h_<cenas>.mp4
+cena001 VAHcp07N9XY
+cena002 VAHcpyUAwVs
+cena005 VAHcp6WAcBc
+cena006 VAHcp3XeJxs
+cenas007-009 VAHcp4GZFdE
+cenas010-012 VAHcp0UmndY
+cenas013-015 VAHcpx3cDQM (015 reprovada: carro e Dudu trocados)
+cenas015-016 VAHcpwOANVc (só 016 usada)
+cenas015-017 VAHcp748y6k (só 017 usada)
+cena015c VAHcp82LSfk (reprovada: quadro de referência errado)
+cenas019-020 VAHcqKyPhf4
+cenas018-021 VAHcqDDNeoo (só 021 usada; 018 com quadro de referência errado)
+cenas015-018 VAHcqHCAp3M
+cenas022-023 VAHcqG9toVc
+cena024 VAHcqKoCOvU
