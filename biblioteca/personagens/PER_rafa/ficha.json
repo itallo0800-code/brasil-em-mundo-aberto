@@ -19,9 +19,10 @@
     "regata preta lisa",
     "corrente prateada fina",
     "óculos escuros de aviador",
-    "bermuda cargo cáqui"
+    "bermuda cargo cáqui",
+    "tênis vermelho liso, sem marca"
   ],
-  "descricao_fixa_prompt": "a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts",
+  "descricao_fixa_prompt": "a fictional Brazilian man around 30, tan brown skin, short black faded hair, neatly trimmed short beard, athletic build, plain black tank top, thin silver chain, aviator sunglasses, khaki cargo shorts, plain red sneakers",
   "imagens_referencia": [],
   "restricoes": [
     "Não se parece com nenhuma pessoa real",

@@ -41,7 +41,7 @@ Prompt em inglês para os dois objetos centrais (copiar literalmente):
 - **Óculos da Luana:** óculos escuros redondos **no rosto** da 005 até a 010; **na cabeça** a partir da 012 (quando ela usa o binóculo); continuam na cabeça até o fim.
 - **Bigode do Dudu:** bigode fino visível em todas as cenas (ficha aprovada v3). Barba cheia ou rosto liso é erro.
 - **Calçado do Dudu:** tênis de lona cinza liso (ficha aprovada).
-- **Calçado do Rafa:** a ficha aprovada não define. **A decidir pela Jasiele** antes da regeneração; até lá, o prompt não deve mostrar os pés do Rafa em close.
+- **Calçado do Rafa:** tênis vermelho liso, sem marca, em todas as cenas (decisão da Jasiele em 2026-12-05, D18; ficha do Rafa v2).
 - **Óculos do Rafa:** óculos de aviador; podem estar no rosto ou presos na regata, mas o mesmo estado dentro de uma mesma cena.
 
 ## 4. Acréscimo ao prompt do carro (EP01)
@@ -68,11 +68,11 @@ Laranja, azul e chumbo são cores de apoio da legenda, não entram na paleta pri
 ## 6. Referências que faltam (precisam de aprovação antes de gerar)
 
 1. **Interior do carro visto do painel**, volante à esquerda, bancos creme e cintos visíveis (a `interior_1` foi reprovada por ter volante à direita; a `interior_2` nunca foi baixada).
-2. **Rafa de frente e de corpo inteiro**, para fixar o calçado.
+2. **Rafa de frente e de corpo inteiro**, com o tênis vermelho.
 3. **Luana de frente**, com os óculos no rosto, e uma variação com os óculos na cabeça e o binóculo.
 4. **Objetos-mestre** (copo de mate e saquinho de biscoito) numa imagem neutra.
 
 Só a `ref_dudu_frente_1.png` está aprovada entre as referências de personagem. Gerar essas imagens é a decisão C da auditoria, ainda não aprovada.
 
 ## Histórico
-- v1 (2026-12-05): primeira versão, a partir da auditoria do vídeo v3.
+- v1 (2026-12-05): primeira versão, a partir da auditoria do vídeo v3. No mesmo dia: calçado do Rafa definido (D18).
